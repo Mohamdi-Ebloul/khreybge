@@ -108,6 +108,10 @@ late String del;
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b24'){}
                           else if(on==true&&del=='b25'){}
+                          else if(on==true&&del=='b3'&&b2==2){}
+                          else if(on==true&&del=='b13'&&b7==2){}
+                          else if(on==true&&del=='b11'&&b6==2){}
+                          
                           else{
                                        setState(() {
                           if(on==false){
@@ -193,6 +197,9 @@ late String del;
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b24'){}
                           else if(on==true&&del=='b25'){}
+                          else if(on==true&&del=='b4'&&b3==2){}
+                          else if(on==true&&del=='b14'&&b8==2){}
+                          else if(on==true&&del=='b12'&&b7==2){}
                           else{
                           
                           setState(() {
@@ -224,6 +231,9 @@ late String del;
                                        
                                         }else  if(del=='b12'){
                                           b7=2;
+                                        } 
+                                        else  if(del=='b14'){
+                                          b8=2;
                                         } 
                                               
                                               }
@@ -276,6 +286,11 @@ late String del;
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b24'){}
                           else if(on==true&&del=='b25'){}
+                          else if(on==true&&del=='b1'&&b2==2){}
+                          else if(on==true&&del=='b5'&&b4==2){}
+                          else if(on==true&&del=='b15'&&b9==2){}
+                          else if(on==true&&del=='b13'&&b8==2){}
+                          else if(on==true&&del=='b11'&&b7==2){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -361,6 +376,9 @@ late String del;
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b24'){}
                           else if(on==true&&del=='b25'){}
+                          else if(on==true&&del=='b2'&&b3==2){}
+                          else if(on==true&&del=='b12'&&b8==2){}
+                          else if(on==true&&del=='b14'&&b9==2){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -390,7 +408,9 @@ late String del;
                                        
                                         }else  if(del=='b14'){
                                           b9=2;
-                                        }
+                                        }else  if(del=='b12'){
+                                          b8=2;
+                                        } 
                                               
                                               }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b4==0? Colors.black:b4==1?Colors.blue:Colors.white, ),
                       ),
@@ -441,6 +461,9 @@ late String del;
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b24'){}
                           else if(on==true&&del=='b25'){}
+                          else if(on==true&&del=='b3'&&b4==2){}
+                          else if(on==true&&del=='b13'&&b9==2){}
+                          else if(on==true&&del=='b15'&&b10==2){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -528,6 +551,11 @@ late String del;
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b24'){}
                           else if(on==true&&del=='b25'){}
+                          else if(on==true&&del=='b16'&&b11==2){}
+                          else if(on==true&&del=='b18'&&b12==2){}
+                          else if(on==true&&del=='b8'&&b7==2){}
+                          
+
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -557,7 +585,9 @@ late String del;
                                       
                                         }else  if(del=='b16'){
                                           b11=2;
-                                        }  
+                                        }else  if(del=='b18'){
+                                          b12=2;
+                                        } 
                                               
                                               }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b6==0? Colors.black:b6==1?Colors.blue:Colors.white, ),
                       ),
@@ -604,6 +634,9 @@ late String del;
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b24'){}
                           else if(on==true&&del=='b25'){}
+                          else if(on==true&&del=='b17'&&b12==2){}
+                          else if(on==true&&del=='b19'&&b13==2){}
+                          else if(on==true&&del=='b10'&&b8==2){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -680,6 +713,11 @@ late String del;
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b24'){}
                           else if(on==true&&del=='b25'){}
+                          else if(on==true&&del=='b6'&&b7==2){}
+                          else if(on==true&&del=='b16'&&b12==2){}
+                          else if(on==true&&del=='b18'&&b13==2){}
+                          else if(on==true&&del=='b20'&&b14==2){}
+                          else if(on==true&&del=='b10'&&b9==2){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -708,8 +746,10 @@ late String del;
                                           b9=2;
                                         }else  if(del=='b18'){
                                           b13=2;
-                                        }else  if(del=='b15'){
-                                          b10=2;
+                                        }else  if(del=='b20'){
+                                          b14=2;
+                                        } else  if(del=='b16'){
+                                          b12=2;
                                         } 
                                          if(del=='b6'){
                                           b7=2;
@@ -759,6 +799,9 @@ late String del;
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b24'){}
                           else if(on==true&&del=='b25'){}
+                          else if(on==true&&del=='b7'&&b8==2){}
+                          else if(on==true&&del=='b17'&&b13==2){}
+                          else if(on==true&&del=='b19'&&b14==2){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -838,6 +881,9 @@ late String del;
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b24'){}
                           else if(on==true&&del=='b25'){}
+                          else if(on==true&&del=='b8'&&b9==2){}
+                          else if(on==true&&del=='b18'&&b14==2){}
+                          else if(on==true&&del=='b20'&&b15==2){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -866,7 +912,9 @@ late String del;
                                           b9=2;
                                         }else  if(del=='b20'){
                                           b15=2;
-                                        }
+                                        }else  if(del=='b18'){
+                                          b14=2;
+                                        } 
                                               
                                               }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b10==0? Colors.black:b10==1?Colors.blue:Colors.white, ),
                       ),
@@ -920,6 +968,11 @@ late String del;
                           else if(on==true&&del=='b22'){}
                           else if(on==true&&del=='b24'){}
                           else if(on==true&&del=='b25'){}
+                          else if(on==true&&del=='b1'&&b6==2){}
+                          else if(on==true&&del=='b3'&&b7==2){}
+                          else if(on==true&&del=='b13'&&b12==2){}
+                          else if(on==true&&del=='b23'&&b17==2){}
+                          else if(on==true&&del=='b21'&&b16==2){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -1001,6 +1054,11 @@ late String del;
                           else if(on==true&&del=='b21'){}
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b25'){}
+                          else if(on==true&&del=='b2'&&b7==2){}
+                          else if(on==true&&del=='b4'&&b18==2){}
+                          else if(on==true&&del=='b14'&&b13==2){}
+                          else if(on==true&&del=='b24'&&b18==2){}
+                          else if(on==true&&del=='b22'&&b17==2){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -1031,6 +1089,10 @@ late String del;
                                           b13=2;
                                         }else  if(del=='b22'){
                                           b17=2;
+                                        } else  if(del=='b4'){
+                                          b8=2;
+                                        }  else  if(del=='b24'){
+                                          b18=2;
                                         } 
                                               
                                               }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b12==0? Colors.black:b12==1?Colors.blue:Colors.white, ),
@@ -1073,6 +1135,14 @@ late String del;
                           else if(on==true&&del=='b20'){}
                           else if(on==true&&del=='b22'){}
                           else if(on==true&&del=='b24'){}
+                          else if(on==true&&del=='b1'&&b7==2){}
+                          else if(on==true&&del=='b3'&&b8==2){}
+                          else if(on==true&&del=='b5'&&b9==2){}
+                          else if(on==true&&del=='b15'&&b14==2){}
+                          else if(on==true&&del=='b25'&&b19==2){}
+                          else if(on==true&&del=='b23'&&b18==2){}
+                          else if(on==true&&del=='b21'&&b17==2){}
+                          else if(on==true&&del=='b11'&&b12==2){}
                           else{
                           setState(() {
                           
@@ -1162,6 +1232,11 @@ late String del;
                           else if(on==true&&del=='b21'){}
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b25'){}
+                          else if(on==true&&del=='b12'&&b13==2){}
+                          else if(on==true&&del=='b2'&&b8==2){}
+                          else if(on==true&&del=='b4'&&b9==2){}
+                          else if(on==true&&del=='b24'&&b19==2){}
+                          else if(on==true&&del=='b22'&&b18==2){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -1244,6 +1319,11 @@ late String del;
                           else if(on==true&&del=='b21'){}
                           else if(on==true&&del=='b22'){}
                           else if(on==true&&del=='b25'){}
+                          else if(on==true&&del=='b13'&&b14==2){}
+                          else if(on==true&&del=='b3'&&b9==2){}
+                          else if(on==true&&del=='b5'&&b10==2){}
+                          else if(on==true&&del=='b23'&&b19==2){}
+                          else if(on==true&&del=='b25'&&b20==2){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -1333,6 +1413,9 @@ late String del;
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b24'){}
                           else if(on==true&&del=='b25'){}
+                          else if(on==true&&del=='b6'&&b11==2){}
+                          else if(on==true&&del=='b8'&&b12==2){}
+                          else if(on==true&&del=='b18'&&b17==2){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -1361,7 +1444,9 @@ late String del;
                                           b11=2;
                                         }else  if(del=='b18'){
                                           b17=2;
-                                        }
+                                        }else  if(del=='b8'){
+                                          b12=2;
+                                        } 
                                               
                                               }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b16==0? Colors.black:b16==1?Colors.blue:Colors.white, ),
                       ),
@@ -1407,6 +1492,9 @@ late String del;
                           else if(on==true&&del=='b20'){}
                           else if(on==true&&del=='b24'){}
                           else if(on==true&&del=='b25'){}
+                          else if(on==true&&del=='b7'&&b12==2){}
+                          else if(on==true&&del=='b9'&&b13==2){}
+                          else if(on==true&&del=='b19'&&b18==2){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -1480,6 +1568,11 @@ late String del;
                           else if(on==true&&del=='b15'){}
                           else if(on==true&&del=='b21'){}
                           else if(on==true&&del=='b25'){}
+                          else if(on==true&&del=='b16'&&b17==2){}
+                          else if(on==true&&del=='b6'&&b12==2){}
+                          else if(on==true&&del=='b8'&&b13==2){}
+                          else if(on==true&&del=='b10'&&b14==2){}
+                          else if(on==true&&del=='b20'&&b19==2){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -1510,6 +1603,10 @@ late String del;
                                           b13=2;
                                         }else  if(del=='b20'){
                                           b19=2;
+                                        } else  if(del=='b6'){
+                                          b12=2;
+                                        } else  if(del=='b10'){
+                                          b14=2;
                                         } 
                                               
                                               }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b18==0? Colors.black:b18==1?Colors.blue:Colors.white, ),
@@ -1555,6 +1652,9 @@ late String del;
                           else if(on==true&&del=='b16'){}
                           else if(on==true&&del=='b21'){}
                           else if(on==true&&del=='b22'){}
+                          else if(on==true&&del=='b17'&&b18==2){}
+                          else if(on==true&&del=='b7'&&b13==2){}
+                          else if(on==true&&del=='b9'&&b14==2){}
                           
                           else{
                           setState(() { if(on==false){
@@ -1634,6 +1734,9 @@ late String del;
                           else if(on==true&&del=='b21'){}
                           else if(on==true&&del=='b22'){}
                           else if(on==true&&del=='b23'){}
+                          else if(on==true&&del=='b18'&&b19==2){}
+                          else if(on==true&&del=='b8'&&b14==2){}
+                          else if(on==true&&del=='b10'&&b15==2){}
                          
                           else{
                           setState(() { if(on==false){
@@ -1663,7 +1766,9 @@ late String del;
                                           b19=2;
                                         }else  if(del=='b10'){
                                           b15=2;
-                                        }
+                                        }else  if(del=='b8'){
+                                          b14=2;
+                                        } 
                                               
                                               }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b20==0? Colors.black:b20==1?Colors.blue:Colors.white, ),
                       ),
@@ -1719,6 +1824,9 @@ late String del;
                           else if(on==true&&del=='b20'){}
                           else if(on==true&&del=='b24'){}
                           else if(on==true&&del=='b25'){}
+                          else if(on==true&&del=='b11'&&b16==2){}
+                          else if(on==true&&del=='b13'&&b17==2){}
+                          else if(on==true&&del=='b23'&&b22==2){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -1796,6 +1904,9 @@ late String del;
                           else if(on==true&&del=='b19'){}
                           else if(on==true&&del=='b20'){}
                           else if(on==true&&del=='b25'){}
+                          else if(on==true&&del=='b12'&&b17==2){}
+                          else if(on==true&&del=='b14'&&b18==2){}
+                          else if(on==true&&del=='b24'&&b23==2){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -1824,7 +1935,9 @@ late String del;
                                           b17=2;
                                         }else  if(del=='b24'){
                                           b23=2;
-                                        }       
+                                        }    else  if(del=='b14'){
+                                          b18=2;
+                                        }    
                                               }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b22==0? Colors.black:b22==1?Colors.blue:Colors.white, ),
                       ),
                     ],
@@ -1869,6 +1982,11 @@ late String del;
                           else if(on==true&&del=='b14'){}
                           else if(on==true&&del=='b16'){}
                           else if(on==true&&del=='b20'){}
+                          else if(on==true&&del=='b21'&&b22==2){}
+                          else if(on==true&&del=='b11'&&b17==2){}
+                          else if(on==true&&del=='b13'&&b18==2){}
+                          else if(on==true&&del=='b15'&&b19==2){}
+                          else if(on==true&&del=='b25'&&b24==2){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -1899,7 +2017,11 @@ late String del;
                                           b18=2;
                                         }else  if(del=='b25'){
                                           b24=2;
-                                        }         
+                                        }  else  if(del=='b11'){
+                                          b17=2;
+                                        }  else  if(del=='b15'){
+                                          b19=2;
+                                        }       
                                               }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b23==0? Colors.black:b23==1?Colors.blue:Colors.white, ),
                       ),
                     ],
@@ -1946,6 +2068,9 @@ late String del;
                           else if(on==true&&del=='b16'){}
                           else if(on==true&&del=='b17'){}
                           else if(on==true&&del=='b21'){}
+                          else if(on==true&&del=='b22'&&b23==2){}
+                          else if(on==true&&del=='b12'&&b18==2){}
+                          else if(on==true&&del=='b14'&&b19==2){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -1974,7 +2099,9 @@ late String del;
                                           b23=2;
                                         }else  if(del=='b14'){
                                           b19=2;
-                                        }
+                                        }else  if(del=='b12'){
+                                          b18=2;
+                                        } 
                                               
                                               }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b24==0? Colors.black:b24==1?Colors.blue:Colors.white, ),
                       ),
@@ -2024,6 +2151,9 @@ late String del;
                           else if(on==true&&del=='b18'){}
                           else if(on==true&&del=='b21'){}
                           else if(on==true&&del=='b22'){}
+                          else if(on==true&&del=='b23'&&b24==2){}
+                          else if(on==true&&del=='b13'&&b19==2){}
+                          else if(on==true&&del=='b15'&&b20==2){}
                       
                           else{
                           setState(() {
