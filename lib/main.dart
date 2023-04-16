@@ -38,9 +38,16 @@ int b11=0;int b12=0;int b13=2;int b14=1;int b15=1;
 int b16=1;int b17=1;int b18=1;int b19=1;int b20=1;
 int b21=1;int b22=1;int b23=1;int b24=1;int b25=1;
 
+int c1=0;int c2=0;int c3=0;int c4=0;int c5=0;
+int c6=0;int c7=0;int c8=0;int c9=0;int c10=0;
+int c11=0;int c12=0;int c13=0;int c14=0;int c15=0;
+int c16=0;int c17=0;int c18=0;int c19=0;int c20=0;
+int c21=0;int c22=0;int c23=0;int c24=0;int c25=0;
+
 bool on=false;
 late String name;
 late String del;
+ late String am;
 
   @override
   Widget build(BuildContext context) {
@@ -117,6 +124,7 @@ late String del;
                           if(on==false){
                             on=true;
                             del='b1';
+                            am='c1';
                             if(b1==0){
                               b1=2;
                               name="bk";
@@ -129,11 +137,14 @@ late String del;
                                 }
                                 else{
                                   on=false;
+
+
                                   if(name=="bk"){
                                    
                                       b1=0;
                                       }
                                         else{
+                                          c1=1;
                                         
                                               b1=1;
                                         } 
@@ -144,12 +155,71 @@ late String del;
                                         }else  if(del=='b13'){
                                           b7=2;
                                         }
+
+                                     if(am=='c1'&&c1==1){
+                                          c1=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c1=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c1=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c1=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c1=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c1=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c1=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c1=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c1=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c1=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c1=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c1=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c1=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c1=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c1=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c1=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c1=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c1=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c1=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c1=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c1=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c1=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c1=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c1=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c1=1;
+                                        }else if(name=='bl'){
+                                          c1=1;
+                                        }else{c1=0;}
+}
+                                         
+                                        
                                               
-                                              }
+                                              
                                               });
                           }
                          
-                                              }, icon: Icon(Icons.bloodtype,size: 40,),color:b1==0? Colors.black:b1==1?Colors.blue:Colors.white, ),
+                                              }, icon:c1==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b1==0? Colors.black:b1==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -206,6 +276,7 @@ late String del;
                           if(on==false){
                             on=true;
                             del='b2';
+                            am='c2';
                             if(b2==0){
                               b2=2;
                               name="bk";
@@ -223,7 +294,7 @@ late String del;
                                       b2=0;
                                       }
                                         else{
-                                        
+                                        c2=1;
                                               b2=1;
                                         }
                                           if(del=='b4'){
@@ -235,11 +306,70 @@ late String del;
                                         else  if(del=='b14'){
                                           b8=2;
                                         } 
+
+          
+
+                                         
+                                             if(am=='c1'&&c1==1){
+                                          c2=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c2=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c2=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c2=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c2=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c2=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c2=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c2=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c2=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c2=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c2=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c2=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c2=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c2=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c2=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c2=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c2=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c2=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c2=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c2=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c2=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c2=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c2=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c2=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c2=1;
+                                        }else if(name=='bl'){
+                                          c2=1;
+                                        }else{c2=0;}
                                               
                                               }
                           
                           
-                          });}}, icon: Icon(Icons.bloodtype,size: 40,),color:b2==0? Colors.black:b2==1?Colors.blue:Colors.white, ),
+                          });}}, icon:c2==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b2==0? Colors.black:b2==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -295,6 +425,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b3';
+                            am='c3';
                             if(b3==0){
                               b3=2;
                               name="bk";
@@ -308,11 +439,11 @@ late String del;
                                 else{
                                   on=false;
                                   if(name=="bk"){
-                                   
+                                     
                                       b3=0;
                                       }
                                         else{
-                                        
+                                         c3=1;
                                               b3=1;
                                         } 
                                           if(del=='b5'){
@@ -326,8 +457,64 @@ late String del;
                                         }else if(del=='b13'){
                                           b8=2;
                                         }
+                                       
+                                             if(am=='c1'&&c1==1){
+                                          c3=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c3=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c3=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c3=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c3=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c3=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c3=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c3=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c3=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c3=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c3=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c3=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c3=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c3=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c3=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c3=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c3=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c3=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c3=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c3=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c3=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c3=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c3=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c3=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c3=1;
+                                        }else if(name=='bl'){
+                                          c3=1;
+                                        }else{c3=0;}
                                               
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b3==0? Colors.black:b3==1?Colors.blue:Colors.white, ),
+                                              }});}},  icon:c3==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b3==0? Colors.black:b3==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -383,6 +570,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b4';
+                            am='c4';
                             if(b4==0){
                               b4=2;
                               name="bk";
@@ -400,7 +588,7 @@ late String del;
                                       b4=0;
                                       }
                                         else{
-                                        
+                                        c4=1;
                                               b4=1;
                                         } 
                                           if(del=='b2'){
@@ -411,8 +599,64 @@ late String del;
                                         }else  if(del=='b12'){
                                           b8=2;
                                         } 
+                                
+                                             if(am=='c1'&&c1==1){
+                                          c4=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c4=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c4=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c4=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c4=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c4=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c4=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c4=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c4=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c4=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c4=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c4=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c4=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c4=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c4=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c4=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c4=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c4=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c4=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c4=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c4=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c4=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c4=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c4=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c4=1;
+                                        }else if(name=='bl'){
+                                          c4=1;
+                                        }else{c4=0;}
                                               
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b4==0? Colors.black:b4==1?Colors.blue:Colors.white, ),
+                                              }});}},  icon:c4==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b4==0? Colors.black:b4==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -468,6 +712,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b5';
+                            am='c5';
                             if(b5==0){
                               b5=2;
                               name="bk";
@@ -485,7 +730,7 @@ late String del;
                                       b5=0;
                                       }
                                         else{
-                                        
+                                        c5=1;
                                               b5=1;
                                         } 
                                       
@@ -496,8 +741,64 @@ late String del;
                                         }else  if(del=='b15'){
                                           b10=2;
                                         } 
+                             
+                                             if(am=='c1'&&c1==1){
+                                          c5=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c5=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c5=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c5=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c5=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c5=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c5=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c5=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c5=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c5=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c5=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c5=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c5=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c5=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c5=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c5=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c5=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c5=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c5=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c5=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c5=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c5=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c5=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c5=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c5=1;
+                                        }else if(name=='bl'){
+                                          c5=1;
+                                        }else{c5=0;}
                                               
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b5==0? Colors.black:b5==1?Colors.blue:Colors.white, ),
+                                              }});}},icon:c5==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b5==0? Colors.black:b5==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -560,6 +861,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b6';
+                            am='c6';
                             if(b6==0){
                               b6=2;
                               name="bk";
@@ -588,8 +890,61 @@ late String del;
                                         }else  if(del=='b18'){
                                           b12=2;
                                         } 
+                                             if(am=='c1'&&c1==1){
+                                          c6=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c6=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c6=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c6=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c6=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c6=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c6=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c6=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c6=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c6=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c6=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c6=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c6=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c6=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c6=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c6=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c6=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c6=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c6=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c6=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c6=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c6=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c6=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c6=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c6=1;
+                                        }else{c6=0;}
                                               
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b6==0? Colors.black:b6==1?Colors.blue:Colors.white, ),
+                                              }});}},  icon:c6==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b6==0? Colors.black:b6==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -622,7 +977,6 @@ late String del;
                           } else if(on==false&&(b7==2)){}
                           else if(on==true&&del=='b4'){}
                           else if(on==true&&del=='b5'){}
-                          else if(on==true&&del=='b8'){}
                           else if(on==true&&del=='b10'){}
                           else if(on==true&&del=='b14'){}
                           else if(on==true&&del=='b15'){}
@@ -641,6 +995,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b7';
+                            am='c7';
                             if(b7==0){
                               b7=2;
                               name="bk";
@@ -661,6 +1016,7 @@ late String del;
                                         
                                               b7=1;
                                         } 
+                                       
                                            if(del=='b9'){
                                           b8=2;
                                         }else  if(del=='b19'){
@@ -668,8 +1024,61 @@ late String del;
                                         }else  if(del=='b17'){
                                           b12=2;
                                         } 
+                                    if(am=='c1'&&c1==1){
+                                          c7=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c7=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c7=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c7=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c7=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c7=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c7=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c7=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c7=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c7=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c7=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c7=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c7=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c7=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c7=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c7=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c7=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c7=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c7=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c7=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c7=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c7=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c7=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c7=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c7=1;
+                                        }else{c7=0;}
                                               
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b7==0? Colors.black:b7==1?Colors.blue:Colors.white, ),
+                                              }});}}, icon:c7==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b7==0? Colors.black:b7==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -704,10 +1113,8 @@ late String del;
                           else if(on==true&&del=='b5'){}
                           else if(on==true&&del=='b11'){}
                           else if(on==true&&del=='b15'){}
-                          else if(on==true&&del=='b16'){}
                           else if(on==true&&del=='b17'){}
                           else if(on==true&&del=='b19'){}
-                          else if(on==true&&del=='b20'){}
                           else if(on==true&&del=='b21'){}
                           else if(on==true&&del=='b22'){}
                           else if(on==true&&del=='b23'){}
@@ -722,6 +1129,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b8';
+                            am='c8';
                             if(b8==0){
                               b8=2;
                               name="bk";
@@ -754,8 +1162,61 @@ late String del;
                                          if(del=='b6'){
                                           b7=2;
                                         } 
+                                           if(am=='c1'&&c1==1){
+                                          c8=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c8=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c8=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c8=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c8=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c8=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c8=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c8=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c8=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c8=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c8=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c8=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c8=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c8=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c8=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c8=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c8=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c8=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c8=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c8=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c8=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c8=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c8=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c8=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c8=1;
+                                        }else{c8=0;}
                                               
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b8==0? Colors.black:b8==1?Colors.blue:Colors.white, ),
+                                              }});}}, icon:c8==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b8==0? Colors.black:b8==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -806,6 +1267,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b9';
+                            am='c9';
                             if(b9==0){
                               b9=2;
                               name="bk";
@@ -833,7 +1295,61 @@ late String del;
                                         }else  if(del=='b17'){
                                           b13=2;
                                         }     
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b9==0? Colors.black:b9==1?Colors.blue:Colors.white, ),
+                                             if(am=='c1'&&c1==1){
+                                          c9=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c9=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c9=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c9=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c9=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c9=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c9=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c9=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c9=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c9=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c9=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c9=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c9=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c9=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c9=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c9=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c9=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c9=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c9=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c9=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c9=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c9=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c9=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c9=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c9=1;
+                                        }else{c9=0;}
+                                              
+                                              }});}},  icon:c9==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b9==0? Colors.black:b9==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -888,6 +1404,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b10';
+                            am='c10';
                             if(b10==0){
                               b10=2;
                               name="bk";
@@ -915,8 +1432,62 @@ late String del;
                                         }else  if(del=='b18'){
                                           b14=2;
                                         } 
+                                             if(am=='c1'&&c1==1){
+                                          c10=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c10=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c10=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c10=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c10=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c10=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c10=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c10=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c10=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c10=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c10=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c10=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c10=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c10=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c10=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c10=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c10=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c10=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c10=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c10=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c10=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c10=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c10=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c10=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c10=1;
+                                        }else{c10=0;}
                                               
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b10==0? Colors.black:b10==1?Colors.blue:Colors.white, ),
+                                              
+                                              }});}},  icon:c10==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b10==0? Colors.black:b10==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -977,6 +1548,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b11';
+                            am='c11';
                             if(b11==0){
                               b11=2;
                               name="bk";
@@ -1009,8 +1581,62 @@ late String del;
                                         }else  if(del=='b21'){
                                           b16=2;
                                         } 
+
+                                           if(am=='c1'&&c1==1){
+                                          c11=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c11=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c11=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c11=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c11=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c11=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c11=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c11=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c11=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c11=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c11=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c11=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c11=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c11=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c11=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c11=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c11=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c11=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c11=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c11=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c11=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c11=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c11=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c11=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c11=1;
+                                        }else{c11=0;}
                                               
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b11==0? Colors.black:b11==1?Colors.blue:Colors.white, ),
+                                              }});}}, icon:c11==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b11==0? Colors.black:b11==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -1063,6 +1689,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b12';
+                            am='c12';
                             if(b12==0){
                               b12=2;
                               name="bk";
@@ -1094,8 +1721,61 @@ late String del;
                                         }  else  if(del=='b24'){
                                           b18=2;
                                         } 
-                                              
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b12==0? Colors.black:b12==1?Colors.blue:Colors.white, ),
+                                              if(am=='c1'&&c1==1){
+                                          c12=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c12=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c12=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c12=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c12=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c12=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c12=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c12=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c12=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c12=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c12=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c12=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c12=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c12=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c12=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c12=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c12=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c12=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c12=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c12=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c12=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c12=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c12=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c12=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c12=1;
+                                        }else{c12=0;}
+
+                                              }});}}, icon:c12==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b12==0? Colors.black:b12==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -1150,6 +1830,7 @@ late String del;
                            if(on==false){
                             on=true;
                             del='b13';
+                            am='c13';
                             if(b13==0){
                               b13=2;
                               name="bk";
@@ -1189,8 +1870,62 @@ late String del;
                                         else  if(del=='b11'){
                                           b12=2;
                                         }
+
+                                           if(am=='c1'&&c1==1){
+                                          c13=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c13=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c13=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c13=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c13=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c13=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c13=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c13=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c13=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c13=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c13=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c13=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c13=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c13=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c13=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c13=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c13=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c13=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c13=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c13=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c13=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c13=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c13=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c13=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c7=1;
+                                        }else{c13=0;}
                                               
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b13==0? Colors.black:b13==1?Colors.blue:Colors.white, ),
+                                              }});}}, icon:c13==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b13==0? Colors.black:b13==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -1241,6 +1976,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b14';
+                            am='c14';
                             if(b14==0){
                               b14=2;
                               name="bk";
@@ -1273,8 +2009,62 @@ late String del;
                                         }else  if(del=='b24'){
                                           b19=2;
                                         } 
+
+                                           if(am=='c1'&&c1==1){
+                                          c14=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c14=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c14=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c14=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c14=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c14=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c14=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c14=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c14=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c14=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c14=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c14=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c14=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c14=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c14=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c14=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c14=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c14=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c14=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c14=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c14=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c14=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c14=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c14=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c14=1;
+                                        }else{c14=0;}
                                               
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b14==0? Colors.black:b14==1?Colors.blue:Colors.white, ),
+                                              }});}}, icon:c14==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b14==0? Colors.black:b14==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -1328,6 +2118,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b15';
+                            am='c15';
                             if(b15==0){
                               b15=2;
                               name="bk";
@@ -1359,8 +2150,62 @@ late String del;
                                         }else  if(del=='b13'){
                                           b14=2;
                                         } 
+
+                                           if(am=='c1'&&c1==1){
+                                          c15=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c15=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c15=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c15=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c15=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c15=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c15=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c15=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c15=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c15=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c15=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c15=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c15=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c15=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c15=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c15=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c15=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c15=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c15=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c15=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c15=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c15=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c15=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c15=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c15=1;
+                                        }else{c15=0;}
                                               
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b15==0? Colors.black:b15==1?Colors.blue:Colors.white, ),
+                                              }});}}, icon:c15==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b15==0? Colors.black:b15==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -1420,6 +2265,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b16';
+                            am='c16';
                             if(b16==0){
                               b16=2;
                               name="bk";
@@ -1447,8 +2293,62 @@ late String del;
                                         }else  if(del=='b8'){
                                           b12=2;
                                         } 
+
+                                           if(am=='c1'&&c1==1){
+                                          c16=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c16=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c16=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c16=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c16=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c16=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c16=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c16=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c16=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c16=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c16=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c16=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c16=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c16=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c16=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c16=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c16=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c16=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c16=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c16=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c16=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c16=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c16=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c16=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c16=1;
+                                        }else{c16=0;}
                                               
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b16==0? Colors.black:b16==1?Colors.blue:Colors.white, ),
+                                              }});}}, icon:c16==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b16==0? Colors.black:b16==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -1499,6 +2399,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b17';
+                            am='c17';
                             if(b17==0){
                               b17=2;
                               name="bk";
@@ -1525,8 +2426,62 @@ late String del;
                                           b13=2;
                                         }else  if(del=='b19'){
                                           b18=2;
-                                        }         
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b17==0? Colors.black:b17==1?Colors.blue:Colors.white, ),
+                                        }  
+
+                                           if(am=='c1'&&c1==1){
+                                          c17=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c17=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c17=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c17=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c17=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c17=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c17=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c17=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c17=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c17=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c17=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c17=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c17=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c17=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c17=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c17=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c17=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c17=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c17=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c17=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c17=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c17=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c17=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c17=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c17=1;
+                                        }else{c17=0;}       
+                                              }});}}, icon:c17==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b17==0? Colors.black:b17==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -1577,6 +2532,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b18';
+                            am='c18';
                             if(b18==0){
                               b18=2;
                               name="bk";
@@ -1608,8 +2564,62 @@ late String del;
                                         } else  if(del=='b10'){
                                           b14=2;
                                         } 
+
+                                                if(am=='c1'&&c1==1){
+                                          c18=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c18=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c18=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c18=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c18=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c18=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c18=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c18=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c18=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c18=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c18=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c18=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c18=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c18=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c18=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c18=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c18=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c18=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c18=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c18=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c18=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c18=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c18=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c18=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c18=1;
+                                        }else{c18=0;}
                                               
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b18==0? Colors.black:b18==1?Colors.blue:Colors.white, ),
+                                              }});}}, icon:c18==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b18==0? Colors.black:b18==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -1660,6 +2670,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b19';
+                            am='c19';
                             if(b19==0){
                               b19=2;
                               name="bk";
@@ -1687,8 +2698,63 @@ late String del;
                                         }else  if(del=='b9'){
                                           b14=2;
                                         } 
+
+                                           
+                                             if(am=='c1'&&c1==1){
+                                          c19=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c19=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c19=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c19=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c19=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c19=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c19=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c19=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c19=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c19=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c19=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c19=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c19=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c19=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c19=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c19=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c19=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c19=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c19=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c19=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c19=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c19=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c19=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c19=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c19=1;
+                                        }else{c19=0;}
                                               
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b19==0? Colors.black:b19==1?Colors.blue:Colors.white, ),
+                                              }});}}, icon:c19==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b19==0? Colors.black:b19==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -1742,6 +2808,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b20';
+                            am='c20';
                             if(b20==0){
                               b20=2;
                               name="bk";
@@ -1769,8 +2836,63 @@ late String del;
                                         }else  if(del=='b8'){
                                           b14=2;
                                         } 
+
+                                           
+                                             if(am=='c1'&&c1==1){
+                                          c20=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c20=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c20=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c20=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c20=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c20=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c20=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c20=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c20=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c20=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c20=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c20=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c20=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c20=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c20=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c20=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c20=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c20=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c20=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c20=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c20=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c20=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c20=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c20=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c20=1;
+                                        }else{c20=0;}
                                               
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b20==0? Colors.black:b20==1?Colors.blue:Colors.white, ),
+                                              }});}}, icon:c20==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b20==0? Colors.black:b20==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -1831,6 +2953,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b21';
+                            am='c21';
                             if(b21==0){
                               b21=2;
                               name="bk";
@@ -1844,7 +2967,7 @@ late String del;
                                 else{
                                   on=false;
                                   if(name=="bk"){
-                                   
+                                      c21=1;
                                       b21=0;
                                       }
                                         else{
@@ -1857,8 +2980,67 @@ late String del;
                                           b17=2;
                                         }else  if(del=='b23'){
                                           b22=2;
-                                        }         
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b21==0? Colors.black:b21==1?Colors.blue:Colors.white, ),
+                                        }     
+
+                                     
+                                             if(am=='c1'&&c1==1){
+                                          c21=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c21=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c21=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c21=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c21=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c21=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c21=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c21=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c21=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c21=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c21=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c21=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c21=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c21=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c21=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c21=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c21=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c21=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c21=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c21=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c21=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c21=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c21=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c21=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c21=1;
+                                        }else if(name=='bk'){
+                                          c21=1;
+                                        }else{c21=0;} 
+                                    
+
+                                              }});}}, icon:c21==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b21==0? Colors.black:b21==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -1911,6 +3093,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b22';
+                            am='c22';
                             if(b22==0){
                               b22=2;
                               name="bk";
@@ -1924,7 +3107,7 @@ late String del;
                                 else{
                                   on=false;
                                   if(name=="bk"){
-                                   
+                                    c22=1;
                                       b22=0;
                                       }
                                         else{
@@ -1938,7 +3121,65 @@ late String del;
                                         }    else  if(del=='b14'){
                                           b18=2;
                                         }    
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b22==0? Colors.black:b22==1?Colors.blue:Colors.white, ),
+
+                                  
+                                             if(am=='c1'&&c1==1){
+                                          c22=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c22=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c22=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c22=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c22=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c22=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c22=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c22=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c22=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c22=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c22=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c22=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c22=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c22=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c22=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c22=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c22=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c22=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c22=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c22=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c22=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c22=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c22=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c22=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c22=1;
+                                        }else if(name=='bk'){
+                                          c22=1;
+                                        }else{c22=0;}
+
+                                              }});}}, icon:c22==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b22==0? Colors.black:b22==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -1991,6 +3232,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b23';
+                            am='c23';
                             if(b23==0){
                               b23=2;
                               name="bk";
@@ -2004,7 +3246,7 @@ late String del;
                                 else{
                                   on=false;
                                   if(name=="bk"){
-                                   
+                                   c23=1;
                                       b23=0;
                                       }
                                         else{
@@ -2022,7 +3264,66 @@ late String del;
                                         }  else  if(del=='b15'){
                                           b19=2;
                                         }       
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b23==0? Colors.black:b23==1?Colors.blue:Colors.white, ),
+
+                                         
+                                             if(am=='c1'&&c1==1){
+                                          c23=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c23=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c23=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c23=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c23=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c23=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c23=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c23=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c23=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c23=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c23=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c23=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c23=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c23=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c23=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c23=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c23=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c23=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c23=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c23=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c23=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c23=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c23=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c23=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c23=1;
+                                        }else if(name=='bk'){
+                                          c23=1;
+                                        }else{c23=0;}
+}
+
+                                              });}}, icon:c23==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b23==0? Colors.black:b23==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -2075,6 +3376,7 @@ late String del;
                           setState(() { if(on==false){
                             on=true;
                             del='b24';
+                            am='c24';
                             if(b24==0){
                               b24=2;
                               name="bk";
@@ -2088,7 +3390,7 @@ late String del;
                                 else{
                                   on=false;
                                   if(name=="bk"){
-                                   
+                                   c24=1;
                                       b24=0;
                                       }
                                         else{
@@ -2102,8 +3404,65 @@ late String del;
                                         }else  if(del=='b12'){
                                           b18=2;
                                         } 
+
+                                         
+                                             if(am=='c1'&&c1==1){
+                                          c24=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c24=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c24=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c24=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c24=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c24=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c24=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c24=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c24=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c24=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c24=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c24=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c24=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c24=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c24=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c24=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c24=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c24=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c24=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c24=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c24=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c24=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c24=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c24=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c24=1;
+                                        }else if(name=='bk'){
+                                          c24=1;
+                                        }else{c24=0;}
                                               
-                                              }});}}, icon: Icon(Icons.bloodtype,size: 40,),color:b24==0? Colors.black:b24==1?Colors.blue:Colors.white, ),
+                                              }});}}, icon:c24==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b24==0? Colors.black:b24==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
@@ -2162,6 +3521,7 @@ late String del;
                                      if(on==false){
                             on=true;
                             del='b25';
+                            am='c25';
                             if(b25==0){
                               b25=2;
                               name="bk";
@@ -2175,12 +3535,12 @@ late String del;
                                 else{
                                   on=false;
                                   if(name=="bk"){
-                                   
+                                  c25=1; 
                                       b25=0;
                                       }
                                         else{
                                         
-                                              b1=25;
+                                              b25=1;
                                         } 
                                           if(del=='b23'){
                                           b24=2;
@@ -2189,10 +3549,66 @@ late String del;
                                         }else  if(del=='b15'){
                                           b20=2;
                                         } 
+                                         
+                                             if(am=='c1'&&c1==1){
+                                          c25=1;
+                                        }else if(am=='c2'&&c2==1){
+                                          c25=1;
+                                        }else if(am=='c3'&&c3==1){
+                                          c25=1;
+                                        }else if(am=='c4'&&c4==1){
+                                          c25=1;
+                                        }else if(am=='c5'&&c5==1){
+                                          c25=1;
+                                        }
+                                        else if(am=='c6'&&c6==1){
+                                          c25=1;
+                                        }else if(am=='c7'&&c7==1){
+                                          c25=1;
+                                        }else if(am=='c8'&&c8==1){
+                                          c25=1;
+                                        }else if(am=='c9'&&c9==1){
+                                          c25=1;
+                                        }else if(am=='c10'&&c10==1){
+                                          c25=1;
+                                        }else if(am=='c11'&&c11==1){
+                                          c25=1;
+                                        }else if(am=='c12'&&c12==1){
+                                          c25=1;
+                                        }else if(am=='c13'&&c13==1){
+                                          c25=1;
+                                        }else if(am=='c14'&&c14==1){
+                                          c25=1;
+                                        }else if(am=='c15'&&c15==1){
+                                          c25=1;
+                                        }else if(am=='c16'&&c16==1){
+                                          c25=1;
+                                        }
+                                        else if(am=='c17'&&c17==1){
+                                          c25=1;
+                                        }else if(am=='c18'&&c18==1){
+                                          c25=1;
+                                        }else if(am=='c19'&&c19==1){
+                                          c25=1;
+                                        }else if(am=='c20'&&c20==1){
+                                          c25=1;
+                                        }else if(am=='c21'&&c21==1){
+                                          c25=1;
+                                        }else if(am=='c22'&&c22==1){
+                                          c25=1;
+                                        }else if(am=='c23'&&c23==1){
+                                          c25=1;
+                                        }else if(am=='c24'&&c24==1){
+                                          c25=1;
+                                        }else if(am=='c25'&&c25==1){
+                                          c25=1;
+                                        }else if(name=='bk'){
+                                          c25=1;
+                                        } else{c25=0;}
                                               
                                               }
                           
-                          });}}, icon: Icon(Icons.bloodtype,size: 40,),color:b25==0? Colors.black:b25==1?Colors.blue:Colors.white, ),
+                          });}}, icon:c25==0? Icon(Icons.circle_sharp,size: 40,):Icon(Icons.expand_circle_down_sharp,size: 40,),color:b25==0? Colors.black:b25==1?Colors.blue:Colors.white, ),
                       ),
                     ],
                   ),
