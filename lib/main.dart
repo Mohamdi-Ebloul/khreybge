@@ -93,31 +93,82 @@ late String del;
                       right: 0.0,
                       bottom: 0.0,
                         child: IconButton(onPressed: (){
-                                      
+                               
                           if(on==true&&(b1!=2)){
                                       
                           } else if(on==false&&(b1==2)){}
-                          else if(on==true&&del=='b4'){}
-                          else if(on==true&&del=='b5'){}
+                          else if(on==true&&del=='b3'&&name=="bk"&&b2==0){}
+                          else if(on==true&&del=='b3'&&name=="bl"&&b2==1){}
+                          else if(on==true&&del=='b4'&&name=="bk"&&b2==0){}
+                          else if(on==true&&del=='b4'&&name=="bl"&&b2==1){}
+                          else if(on==true&&del=='b4'&&name=="bk"&&b3==0){}
+                          else if(on==true&&del=='b4'&&name=="bl"&&b3==1){}
+                          else if(on==true&&del=='b5'&&name=="bk"&&b2==0){}
+                          else if(on==true&&del=='b5'&&name=="bl"&&b2==1){}
+                          else if(on==true&&del=='b5'&&name=="bk"&&b3==0){}
+                          else if(on==true&&del=='b5'&&name=="bl"&&b3==1){}
+                          else if(on==true&&del=='b5'&&name=="bk"&&b4==0){}
+                          else if(on==true&&del=='b5'&&name=="bl"&&b4==1){}
+                          else if(on==true&&del=='b11'&&name=="bk"&&b6==0){}
+                          else if(on==true&&del=='b11'&&name=="bl"&&b6==1){}
+                          else if(on==true&&del=='b16'&&name=="bk"&&b6==0){}
+                          else if(on==true&&del=='b16'&&name=="bl"&&b6==1){}
+                          else if(on==true&&del=='b16'&&name=="bk"&&b11==0){}
+                          else if(on==true&&del=='b16'&&name=="bl"&&b11==1){}
+                          else if(on==true&&del=='b21'&&name=="bk"&&b6==0){}
+                          else if(on==true&&del=='b21'&&name=="bl"&&b6==1){}
+                          else if(on==true&&del=='b21'&&name=="bk"&&b11==0){}
+                          else if(on==true&&del=='b21'&&name=="bl"&&b11==1){}
+                          else if(on==true&&del=='b21'&&name=="bk"&&b16==0){}
+                          else if(on==true&&del=='b21'&&name=="bl"&&b16==1){}
+                          else if(on==true&&del=='b13'&&name=="bk"&&b7==0){}
+                          else if(on==true&&del=='b13'&&name=="bl"&&b7==1){}
+                          else if(on==true&&del=='b19'&&name=="bk"&&b7==0){}
+                          else if(on==true&&del=='b19'&&name=="bl"&&b7==1){}
+                          else if(on==true&&del=='b19'&&name=="bk"&&b13==0){}
+                          else if(on==true&&del=='b19'&&name=="bl"&&b13==1){}
+                          else if(on==true&&del=='b25'&&name=="bk"&&b7==0){}
+                          else if(on==true&&del=='b25'&&name=="bl"&&b7==1){}
+                          else if(on==true&&del=='b25'&&name=="bk"&&b13==0){}
+                          else if(on==true&&del=='b25'&&name=="bl"&&b13==1){}
+                          else if(on==true&&del=='b25'&&name=="bk"&&b19==0){}
+                          else if(on==true&&del=='b25'&&name=="bl"&&b19==1){}
+                          
+
+
+                          else if(on==true&&del=='b4'&&c4==0){}
+                          else if(on==true&&del=='b4'&&b2!=2&&b3!=2){}
+                          else if(on==true&&del=='b5'&&c5==0){}
+                          else if(on==true&&del=='b5'&&b2!=2&&b3!=2){}
+                          else if(on==true&&del=='b5'&&b2!=2&&b4!=2){}
+                          else if(on==true&&del=='b5'&&b3!=2&&b4!=2){}
                           else if(on==true&&del=='b8'){}
                           else if(on==true&&del=='b9'){}
                           else if(on==true&&del=='b10'){}
                           else if(on==true&&del=='b12'){}
                           else if(on==true&&del=='b14'){}
                           else if(on==true&&del=='b15'){}
-                          else if(on==true&&del=='b16'){}
+                          // else if(on==true&&del=='b16'&&c16==0){}                          else if(on==true&&del=='b5'&&b2==2&&b4==2){}
+                          else if(on==true&&del=='b16'&&b6!=2&&b11!=2){}
                           else if(on==true&&del=='b17'){}
                           else if(on==true&&del=='b18'){}
-                          else if(on==true&&del=='b19'){}
+                          else if(on==true&&del=='b19'&&c19==0){}
+                          else if(on==true&&del=='b19'&&b13!=2&&b7!=2){}
                           else if(on==true&&del=='b20'){}
-                          else if(on==true&&del=='b21'){}
+                          else if(on==true&&del=='b21'&&c21==0){}
+                          else if(on==true&&del=='b21'&&b16!=2&&b11!=2){}
+                          else if(on==true&&del=='b21'&&b16!=2&&b6!=2){}
+                          else if(on==true&&del=='b21'&&b11!=2&&b6!=2){}
                           else if(on==true&&del=='b22'){}
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b24'){}
-                          else if(on==true&&del=='b25'){}
-                          else if(on==true&&del=='b3'&&b2==2){}
-                          else if(on==true&&del=='b13'&&b7==2){}
-                          else if(on==true&&del=='b11'&&b6==2){}
+                          else if(on==true&&del=='b25'&&c25==0){}
+                          else if(on==true&&del=='b25'&&b13!=2&&b7!=2){}
+                          else if(on==true&&del=='b25'&&b13!=2&&b19!=2){}
+                          else if(on==true&&del=='b25'&&b7!=2&&b19!=2){}
+                          else if(on==true&&del=='b3'&&b2==2&&c3==0){}
+                          else if(on==true&&del=='b13'&&b7==2&&c13==0){}
+                          else if(on==true&&del=='b11'&&b6==2&&c11==0){}
                           
                           else{
                                        setState(() {
@@ -150,10 +201,22 @@ late String del;
                                         } 
                                         if(del=='b3'){
                                           b2=2;
+                                        }else  if(del=='b4'){
+                                          b2=2;b3=2;
+                                        }else  if(del=='b5'){
+                                          b2=2;b3=2;b4=2;
                                         }else  if(del=='b11'){
                                           b6=2;
+                                        }else  if(del=='b16'){
+                                          b6=2;b11=2;
+                                        }else  if(del=='b21'){
+                                          b6=2;b16=2;b11=2;
                                         }else  if(del=='b13'){
                                           b7=2;
+                                        }else  if(del=='b19'){
+                                          b6=2;b13=2;
+                                        }else  if(del=='b25'){
+                                          b6=2;b13=2;b19=2;
                                         }
 
                                      if(am=='c1'&&c1==1){
@@ -251,25 +314,64 @@ late String del;
                             if(on==true&&(b2!=2)){
                         
                           } else if(on==false&&(b2==2)){}
-                          else if(on==true&&del=='b5'){}
+
+
+                          
+                          
+                          else if(on==true&&del=='b4'&&name=="bk"&&b3==0){}
+                          else if(on==true&&del=='b4'&&name=="bl"&&b3==1){}
+                          
+                          else if(on==true&&del=='b5'&&name=="bk"&&b3==0){}
+                          else if(on==true&&del=='b5'&&name=="bl"&&b3==1){}
+                          else if(on==true&&del=='b5'&&name=="bk"&&b4==0){}
+                          else if(on==true&&del=='b5'&&name=="bl"&&b4==1){}
+                          else if(on==true&&del=='b12'&&name=="bk"&&b7==0){}
+                          else if(on==true&&del=='b12'&&name=="bl"&&b7==1){}
+                          else if(on==true&&del=='b17'&&name=="bk"&&b7==0){}
+                          else if(on==true&&del=='b17'&&name=="bl"&&b7==1){}
+                          else if(on==true&&del=='b17'&&name=="bk"&&b12==0){}
+                          else if(on==true&&del=='b17'&&name=="bl"&&b12==1){}
+                          else if(on==true&&del=='b22'&&name=="bk"&&b6==0){}
+                          else if(on==true&&del=='b22'&&name=="bl"&&b6==1){}
+                          else if(on==true&&del=='b22'&&name=="bk"&&b12==0){}
+                          else if(on==true&&del=='b22'&&name=="bl"&&b12==1){}
+                          else if(on==true&&del=='b22'&&name=="bk"&&b17==0){}
+                          else if(on==true&&del=='b22'&&name=="bl"&&b17==1){}
+                          else if(on==true&&del=='b14'&&name=="bk"&&b8==0){}
+                          else if(on==true&&del=='b14'&&name=="bl"&&b8==1){}
+                          else if(on==true&&del=='b20'&&name=="bk"&&b8==0){}
+                          else if(on==true&&del=='b20'&&name=="bl"&&b8==1){}
+                          else if(on==true&&del=='b20'&&name=="bk"&&b14==0){}
+                          else if(on==true&&del=='b20'&&name=="bl"&&b14==1){}
+                       
+                          
+
+
+                          else if(on==true&&del=='b5'&&c5==0){}
+                          else if(on==true&&del=='b5'&&b4!=2&&b3!=2){}
                           else if(on==true&&del=='b9'){}
                           else if(on==true&&del=='b10'){}
                           else if(on==true&&del=='b11'){}
                           else if(on==true&&del=='b13'){}
                           else if(on==true&&del=='b15'){}
                           else if(on==true&&del=='b16'){}
-                          else if(on==true&&del=='b17'){}
+                          else if(on==true&&del=='b17'&&c17==0){}
+                          else if(on==true&&del=='b17'&&b7!=2&&b12!=2){}
                           else if(on==true&&del=='b18'){}
                           else if(on==true&&del=='b19'){}
-                          else if(on==true&&del=='b20'){}
+                          else if(on==true&&del=='b20'&&c2==0){}
+                          else if(on==true&&del=='b20'&&b14!=2&&b8!=2){}
                           else if(on==true&&del=='b21'){}
-                          else if(on==true&&del=='b22'){}
+                          else if(on==true&&del=='b22'&&c22==0){}
+                          else if(on==true&&del=='b22'&&b17!=2&&b12!=2){}
+                          else if(on==true&&del=='b22'&&b17!=2&&b7!=2){}
+                          else if(on==true&&del=='b22'&&b12!=2&&b7!=2){}
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b24'){}
                           else if(on==true&&del=='b25'){}
-                          else if(on==true&&del=='b4'&&b3==2){}
-                          else if(on==true&&del=='b14'&&b8==2){}
-                          else if(on==true&&del=='b12'&&b7==2){}
+                          else if(on==true&&del=='b4'&&b3==2&&c4==0){}
+                          else if(on==true&&del=='b14'&&b8==2&&c14==0){}
+                          else if(on==true&&del=='b12'&&b7==2&&c12==0){}
                           else{
                           
                           setState(() {
@@ -300,11 +402,20 @@ late String del;
                                           if(del=='b4'){
                                           b3=2;
                                        
-                                        }else  if(del=='b12'){
+                                        }else  if(del=='b5'){
+                                          b3=2;b4=2;
+                                        } 
+                                        else  if(del=='b12'){
                                           b7=2;
+                                        } else  if(del=='b17'){
+                                          b7=2;b12=2;
+                                        } else  if(del=='b22'){
+                                          b7=2;b12=2;b17=2;
                                         } 
                                         else  if(del=='b14'){
                                           b8=2;
+                                        } else  if(del=='b20'){
+                                          b14=2;b8=2;
                                         } 
 
           
@@ -400,27 +511,56 @@ late String del;
                             if(on==true&&(b3!=2)){
                         
                           } else if(on==false&&(b3==2)){}
+
+
+                          else if(on==true&&del=='b1'&&name=="bk"&&b2==0){}
+                          else if(on==true&&del=='b1'&&name=="bl"&&b2==1){}
+                        
+                          else if(on==true&&del=='b5'&&name=="bk"&&b4==0){}
+                          else if(on==true&&del=='b5'&&name=="bl"&&b4==1){}
+                        
+                          else if(on==true&&del=='b11'&&name=="bk"&&b7==0){}
+                          else if(on==true&&del=='b11'&&name=="bl"&&b7==1){}
+                          else if(on==true&&del=='b15'&&name=="bk"&&b9==0){}
+                          else if(on==true&&del=='b15'&&name=="bl"&&b9==1){}
+                          
+                          else if(on==true&&del=='b13'&&name=="bk"&&b8==0){}
+                          else if(on==true&&del=='b13'&&name=="bl"&&b8==1){}
+                          else if(on==true&&del=='b18'&&name=="bk"&&b8==0){}
+                          else if(on==true&&del=='b18'&&name=="bl"&&b8==1){}
+                          else if(on==true&&del=='b18'&&name=="bk"&&b13==0){}
+                          else if(on==true&&del=='b18'&&name=="bl"&&b13==1){}
+                          else if(on==true&&del=='b23'&&name=="bk"&&b8==0){}
+                          else if(on==true&&del=='b23'&&name=="bl"&&b8==1){}
+                          else if(on==true&&del=='b23'&&name=="bk"&&b13==0){}
+                          else if(on==true&&del=='b23'&&name=="bl"&&b13==1){}
+                          else if(on==true&&del=='b23'&&name=="bk"&&b18==0){}
+                          else if(on==true&&del=='b23'&&name=="bl"&&b18==1){}
+                          
+
                           else if(on==true&&del=='b6'){}
                           else if(on==true&&del=='b10'){}
-                          else if(on==true&&del=='b11'){}
                           else if(on==true&&del=='b12'){}
                           else if(on==true&&del=='b14'){}
-                          else if(on==true&&del=='b15'){}
                           else if(on==true&&del=='b16'){}
                           else if(on==true&&del=='b17'){}
-                          else if(on==true&&del=='b18'){}
+                          else if(on==true&&del=='b18'&&c18==0){}
+                          else if(on==true&&del=='b18'&&b13!=2&&b8!=2){}
                           else if(on==true&&del=='b19'){}
                           else if(on==true&&del=='b20'){}
                           else if(on==true&&del=='b21'){}
                           else if(on==true&&del=='b22'){}
-                          else if(on==true&&del=='b23'){}
+                          else if(on==true&&del=='b23'&&c23==0){}
+                          else if(on==true&&del=='b23'&&b13!=2&&b8!=2){}
+                          else if(on==true&&del=='b23'&&b13!=2&&b18!=2){}
+                          else if(on==true&&del=='b23'&&b18!=2&&b8!=2){}
                           else if(on==true&&del=='b24'){}
                           else if(on==true&&del=='b25'){}
-                          else if(on==true&&del=='b1'&&b2==2){}
-                          else if(on==true&&del=='b5'&&b4==2){}
-                          else if(on==true&&del=='b15'&&b9==2){}
-                          else if(on==true&&del=='b13'&&b8==2){}
-                          else if(on==true&&del=='b11'&&b7==2){}
+                          else if(on==true&&del=='b1'&&b2==2&&c1==0){}
+                          else if(on==true&&del=='b5'&&b4==2&&c5==0){}
+                          else if(on==true&&del=='b15'&&b9==2&&c15==0){}
+                          else if(on==true&&del=='b13'&&b8==2&&c13==0){}
+                          else if(on==true&&del=='b11'&&b7==2&&c11==0){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -456,8 +596,12 @@ late String del;
                                           b7=2;
                                         }else if(del=='b13'){
                                           b8=2;
-                                        }
-                                       
+                                        }else  if(del=='b18'){
+                                          b8=2;b13=2;
+                                        }else  if(del=='b23'){
+                                          b8=2;b13=2;b18=2;}
+
+
                                              if(am=='c1'&&c1==1){
                                           c3=1;
                                         }else if(am=='c2'&&c2==1){
@@ -546,26 +690,60 @@ late String del;
                             if(on==true&&(b4!=2)){
                         
                           } else if(on==false&&(b4==2)){}
-                          else if(on==true&&del=='b1'){}
+
+
+                          else if(on==true&&del=='b2'&&name=="bk"&&b3==0){}
+                          else if(on==true&&del=='b2'&&name=="bl"&&b3==1){}
+                          else if(on==true&&del=='b1'&&name=="bk"&&b2==0){}
+                          else if(on==true&&del=='b1'&&name=="bl"&&b2==1){}
+                          else if(on==true&&del=='b1'&&name=="bk"&&b3==0){}
+                          else if(on==true&&del=='b1'&&name=="bl"&&b3==1){}
+                          
+                          else if(on==true&&del=='b12'&&name=="bk"&&b8==0){}
+                          else if(on==true&&del=='b12'&&name=="bl"&&b8==1){}
+                          else if(on==true&&del=='b16'&&name=="bk"&&b8==0){}
+                          else if(on==true&&del=='b16'&&name=="bl"&&b8==1){}
+                          else if(on==true&&del=='b16'&&name=="bk"&&b12==0){}
+                          else if(on==true&&del=='b16'&&name=="bl"&&b12==1){}
+                         
+                          else if(on==true&&del=='b14'&&name=="bk"&&b9==0){}
+                          else if(on==true&&del=='b14'&&name=="bl"&&b9==1){}
+                          else if(on==true&&del=='b19'&&name=="bk"&&b9==0){}
+                          else if(on==true&&del=='b19'&&name=="bl"&&b9==1){}
+                          else if(on==true&&del=='b19'&&name=="bk"&&b14==0){}
+                          else if(on==true&&del=='b19'&&name=="bl"&&b14==1){}
+                          else if(on==true&&del=='b24'&&name=="bk"&&b9==0){}
+                          else if(on==true&&del=='b24'&&name=="bl"&&b9==1){}
+                          else if(on==true&&del=='b24'&&name=="bk"&&b14==0){}
+                          else if(on==true&&del=='b24'&&name=="bl"&&b14==1){}
+                          else if(on==true&&del=='b24'&&name=="bk"&&b19==0){}
+                          else if(on==true&&del=='b24'&&name=="bl"&&b19==1){}
+                          
+                          else if(on==true&&del=='b1'&&c1==0){}
+                          else if(on==true&&del=='b1'&&b2!=2&&b3!=2){}
                           else if(on==true&&del=='b6'){}
                           else if(on==true&&del=='b7'){}
                           else if(on==true&&del=='b11'){}
-                          else if(on==true&&del=='b12'){}
                           else if(on==true&&del=='b13'){}
                           else if(on==true&&del=='b15'){}
-                          else if(on==true&&del=='b16'){}
+                          else if(on==true&&del=='b16'&&c16==0){}
+                          else if(on==true&&del=='b16'&&b12!=2&&b8!=2){}
                           else if(on==true&&del=='b17'){}
                           else if(on==true&&del=='b18'){}
-                          else if(on==true&&del=='b19'){}
+                          else if(on==true&&del=='b19'&&c19==0){}
+                          else if(on==true&&del=='b1'&&b14!=2&&b9!=2){}
                           else if(on==true&&del=='b20'){}
                           else if(on==true&&del=='b21'){}
                           else if(on==true&&del=='b22'){}
                           else if(on==true&&del=='b23'){}
-                          else if(on==true&&del=='b24'){}
+                          else if(on==true&&del=='b24'&&c24==0){}
+                          else if(on==true&&del=='b24'&&b14!=2&&b9!=2){}
+                          else if(on==true&&del=='b24'&&b14!=2&&b19!=2){}
+                          else if(on==true&&del=='b24'&&b19!=2&&b9!=2){}
                           else if(on==true&&del=='b25'){}
-                          else if(on==true&&del=='b2'&&b3==2){}
-                          else if(on==true&&del=='b12'&&b8==2){}
-                          else if(on==true&&del=='b14'&&b9==2){}
+                          else if(on==true&&del=='b2'&&b3==2&&c2==0){}
+                          else if(on==true&&del=='b12'&&b8==2&&c12==0){}
+                          else if(on==true&&del=='b14'&&b9==2&&c14==0){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -594,11 +772,21 @@ late String del;
                                           if(del=='b2'){
                                           b3=2;
                                        
-                                        }else  if(del=='b14'){
+                                        }else if(del=='b1'){
+                                          b3=2;b2=2;
+                                        }
+                                        else  if(del=='b14'){
                                           b9=2;
-                                        }else  if(del=='b12'){
+                                        }else  if(del=='b19'){
+                                          b9=2;b14=2;
+                                        }else  if(del=='b24'){
+                                          b9=2;b14=2;b19=2;
+                                        }
+                                        else  if(del=='b12'){
                                           b8=2;
-                                        } 
+                                        } else  if(del=='b16'){
+                                          b12=2;b8=2;
+                                        }
                                 
                                              if(am=='c1'&&c1==1){
                                           c4=1;
@@ -687,8 +875,51 @@ late String del;
                             if(on==true&&(b5!=2)){
                       
                           } else if(on==false&&(b5==2)){}
-                          else if(on==true&&del=='b1'){}
-                          else if(on==true&&del=='b2'){}
+
+
+                          else if(on==true&&del=='b3'&&name=="bk"&&b4==0){}
+                          else if(on==true&&del=='b3'&&name=="bl"&&b4==1){}
+                          else if(on==true&&del=='b2'&&name=="bk"&&b4==0){}
+                          else if(on==true&&del=='b2'&&name=="bl"&&b4==1){}
+                          else if(on==true&&del=='b2'&&name=="bk"&&b3==0){}
+                          else if(on==true&&del=='b2'&&name=="bl"&&b3==1){}
+                          else if(on==true&&del=='b1'&&name=="bk"&&b2==0){}
+                          else if(on==true&&del=='b1'&&name=="bl"&&b2==1){}
+                          else if(on==true&&del=='b1'&&name=="bk"&&b3==0){}
+                          else if(on==true&&del=='b1'&&name=="bl"&&b3==1){}
+                          else if(on==true&&del=='b1'&&name=="bk"&&b4==0){}
+                          else if(on==true&&del=='b1'&&name=="bl"&&b4==1){}
+                          else if(on==true&&del=='b15'&&name=="bk"&&b10==0){}
+                          else if(on==true&&del=='b15'&&name=="bl"&&b10==1){}
+                          else if(on==true&&del=='b20'&&name=="bk"&&b10==0){}
+                          else if(on==true&&del=='b20'&&name=="bl"&&b10==1){}
+                          else if(on==true&&del=='b20'&&name=="bk"&&b15==0){}
+                          else if(on==true&&del=='b20'&&name=="bl"&&b15==1){}
+                          else if(on==true&&del=='b25'&&name=="bk"&&b10==0){}
+                          else if(on==true&&del=='b25'&&name=="bl"&&b10==1){}
+                          else if(on==true&&del=='b25'&&name=="bk"&&b15==0){}
+                          else if(on==true&&del=='b25'&&name=="bl"&&b15==1){}
+                          else if(on==true&&del=='b25'&&name=="bk"&&b20==0){}
+                          else if(on==true&&del=='b25'&&name=="bl"&&b20==1){}
+                          else if(on==true&&del=='b13'&&name=="bk"&&b9==0){}
+                          else if(on==true&&del=='b13'&&name=="bl"&&b9==1){}
+                          else if(on==true&&del=='b17'&&name=="bk"&&b9==0){}
+                          else if(on==true&&del=='b17'&&name=="bl"&&b9==1){}
+                          else if(on==true&&del=='b17'&&name=="bk"&&b13==0){}
+                          else if(on==true&&del=='b17'&&name=="bl"&&b13==1){}
+                          else if(on==true&&del=='b21'&&name=="bk"&&b9==0){}
+                          else if(on==true&&del=='b21'&&name=="bl"&&b9==1){}
+                          else if(on==true&&del=='b21'&&name=="bk"&&b13==0){}
+                          else if(on==true&&del=='b21'&&name=="bl"&&b13==1){}
+                          else if(on==true&&del=='b21'&&name=="bk"&&b17==0){}
+                          else if(on==true&&del=='b21'&&name=="bl"&&b17==1){}
+                          
+                          else if(on==true&&del=='b1'&&c1==0){}
+                          else if(on==true&&del=='b1'&&b2!=2&&b3!=2){}
+                          else if(on==true&&del=='b1'&&b2!=2&&b4!=2){}
+                          else if(on==true&&del=='b1'&&b4!=2&&b3!=2){}
+                          else if(on==true&&del=='b2'&&c2==0){}
+                          else if(on==true&&del=='b2'&&b3!=2&&b4!=2){}
                           else if(on==true&&del=='b6'){}
                           else if(on==true&&del=='b7'){}
                           else if(on==true&&del=='b8'){}
@@ -696,18 +927,26 @@ late String del;
                           else if(on==true&&del=='b12'){}
                           else if(on==true&&del=='b14'){}
                           else if(on==true&&del=='b16'){}
-                          else if(on==true&&del=='b17'){}
+                          else if(on==true&&del=='b17'&&c17==0){}
+                          else if(on==true&&del=='b17'&&b13!=2&&b9!=2){}
                           else if(on==true&&del=='b18'){}
                           else if(on==true&&del=='b19'){}
-                          else if(on==true&&del=='b20'){}
-                          else if(on==true&&del=='b21'){}
+                          else if(on==true&&del=='b20'&&c2==0){}
+                          else if(on==true&&del=='b20'&&b15!=2&&b10!=2){}
+                          else if(on==true&&del=='b21'&&c21==0){}
+                          else if(on==true&&del=='b21'&&b17!=2&&b13!=2){}
+                          else if(on==true&&del=='b21'&&b17!=2&&b9!=2){}
+                          else if(on==true&&del=='b21'&&b9!=2&&b13!=2){}
                           else if(on==true&&del=='b22'){}
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b24'){}
-                          else if(on==true&&del=='b25'){}
-                          else if(on==true&&del=='b3'&&b4==2){}
-                          else if(on==true&&del=='b13'&&b9==2){}
-                          else if(on==true&&del=='b15'&&b10==2){}
+                          else if(on==true&&del=='b25'&&c25==0){}
+                          else if(on==true&&del=='b25'&&b10!=2&&b15!=2){}
+                          else if(on==true&&del=='b25'&&b10!=2&&b20!=2){}
+                          else if(on==true&&del=='b25'&&b20!=2&&b15!=2){}
+                          else if(on==true&&del=='b3'&&b4==2&&c3==0){}
+                          else if(on==true&&del=='b13'&&b9==2&&c13==0){}
+                          else if(on==true&&del=='b15'&&b10==2&&c15==0){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -736,11 +975,25 @@ late String del;
                                       
                                         if(del=='b3'){
                                           b4=2;
-                                        }else  if(del=='b13'){
+                                        }else  if(del=='b1'){
+                                          b4=2;b2=2;b3=2;
+                                        }else  if(del=='b2'){
+                                          b3=2;b4=2;
+                                        }
+                                        else  if(del=='b13'){
                                           b9=2;
-                                        }else  if(del=='b15'){
+                                        }else  if(del=='b17'){
+                                          b9=2;b13=2;
+                                        }else  if(del=='b21'){
+                                          b9=2;b13=2;b17=2;
+                                        }
+                                        else  if(del=='b15'){
                                           b10=2;
-                                        } 
+                                        } else  if(del=='b20'){
+                                          b10=2;b15=2;
+                                        }else  if(del=='b25'){
+                                          b10=2;b15=2;b20=2;
+                                        }
                              
                                              if(am=='c1'&&c1==1){
                                           c5=1;
@@ -839,22 +1092,28 @@ late String del;
                           else if(on==true&&del=='b3'){}
                           else if(on==true&&del=='b4'){}
                           else if(on==true&&del=='b5'){}
-                          else if(on==true&&del=='b9'){}
-                          else if(on==true&&del=='b10'){}
+                          else if(on==true&&del=='b9'&&c9==0){}
+                          else if(on==true&&del=='b9'&&b7!=2&&b8!=2){}
+                          else if(on==true&&del=='b10'&&c10==0){}
+                          else if(on==true&&del=='b10'&&b7!=2&&b8!=2){}
+                          else if(on==true&&del=='b10'&&b7!=2&&b9!=2){}
+                          else if(on==true&&del=='b10'&&b9!=2&&b8!=2){}
                           else if(on==true&&del=='b13'){}
                           else if(on==true&&del=='b14'){}
                           else if(on==true&&del=='b15'){}
                           else if(on==true&&del=='b17'){}
                           else if(on==true&&del=='b19'){}
                           else if(on==true&&del=='b20'){}
-                          else if(on==true&&del=='b21'){}
+                          else if(on==true&&del=='b21'&&c21==0){}
+                          else if(on==true&&del=='b21'&&b6!=2&&b11!=2){}
                           else if(on==true&&del=='b22'){}
                           else if(on==true&&del=='b23'){}
-                          else if(on==true&&del=='b24'){}
+                          else if(on==true&&del=='b24'&&c21==0){}
+                          else if(on==true&&del=='b24'&&b12!=2&&b18!=2){}
                           else if(on==true&&del=='b25'){}
-                          else if(on==true&&del=='b16'&&b11==2){}
-                          else if(on==true&&del=='b18'&&b12==2){}
-                          else if(on==true&&del=='b8'&&b7==2){}
+                          else if(on==true&&del=='b16'&&b11==2&&c16==0){}
+                          else if(on==true&&del=='b18'&&b12==2&&c18==0){}
+                          else if(on==true&&del=='b8'&&b7==2&&c8==0){}
                           
 
                           else{
@@ -885,11 +1144,21 @@ late String del;
                                           if(del=='b8'){
                                           b7=2;
                                       
-                                        }else  if(del=='b16'){
+                                        }else  if(del=='b9'){
+                                          b8=2;b7=2;
+                                        }else  if(del=='b10'){
+                                          b7=2;b8=2;b9=2;
+                                        }
+                                        else  if(del=='b16'){
                                           b11=2;
-                                        }else  if(del=='b18'){
+                                        }else  if(del=='b21'){
+                                          b11=2;b16=2;
+                                        }
+                                        else  if(del=='b18'){
                                           b12=2;
-                                        } 
+                                        } else  if(del=='b24'){
+                                          b12=2;b18=2;
+                                        }
                                              if(am=='c1'&&c1==1){
                                           c6=1;
                                         }else if(am=='c2'&&c2==1){
@@ -977,20 +1246,23 @@ late String del;
                           } else if(on==false&&(b7==2)){}
                           else if(on==true&&del=='b4'){}
                           else if(on==true&&del=='b5'){}
-                          else if(on==true&&del=='b10'){}
+                          else if(on==true&&del=='b10'&&c10==0){}
+                          else if(on==true&&del=='b10'&&b9!=2&&b8!=2){}
                           else if(on==true&&del=='b14'){}
                           else if(on==true&&del=='b15'){}
                           else if(on==true&&del=='b16'){}
                           else if(on==true&&del=='b18'){}
                           else if(on==true&&del=='b20'){}
                           else if(on==true&&del=='b21'){}
-                          else if(on==true&&del=='b22'){}
+                          else if(on==true&&del=='b22'&&c22==0){}
+                          else if(on==true&&del=='b22'&&b12!=2&&b17!=2){}
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b24'){}
-                          else if(on==true&&del=='b25'){}
-                          else if(on==true&&del=='b17'&&b12==2){}
-                          else if(on==true&&del=='b19'&&b13==2){}
-                          else if(on==true&&del=='b10'&&b8==2){}
+                          else if(on==true&&del=='b25'&&c25==0){}
+                          else if(on==true&&del=='b25'&&b19!=2&&b13!=2){}
+                          else if(on==true&&del=='b17'&&b12==2&&c17==0){}
+                          else if(on==true&&del=='b19'&&b13==2&&c19==0){}
+                          else if(on==true&&del=='b10'&&b8==2&&c10==0){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -1019,11 +1291,19 @@ late String del;
                                        
                                            if(del=='b9'){
                                           b8=2;
-                                        }else  if(del=='b19'){
+                                        }else  if(del=='b10'){
+                                          b8=2;b9=2;
+                                        }
+                                        else  if(del=='b19'){
                                           b13=2;
-                                        }else  if(del=='b17'){
+                                        }else  if(del=='b25'){
+                                          b13=2;b19=2;
+                                        }
+                                        else  if(del=='b17'){
                                           b12=2;
-                                        } 
+                                        } else  if(del=='b25'){
+                                          b17=2;b12=2;
+                                        }
                                     if(am=='c1'&&c1==1){
                                           c7=1;
                                         }else if(am=='c2'&&c2==1){
@@ -1117,14 +1397,15 @@ late String del;
                           else if(on==true&&del=='b19'){}
                           else if(on==true&&del=='b21'){}
                           else if(on==true&&del=='b22'){}
-                          else if(on==true&&del=='b23'){}
+                          else if(on==true&&del=='b23'&&c23==0){}
+                          else if(on==true&&del=='b23'&&b13!=2&&b18!=2){}
                           else if(on==true&&del=='b24'){}
                           else if(on==true&&del=='b25'){}
-                          else if(on==true&&del=='b6'&&b7==2){}
-                          else if(on==true&&del=='b16'&&b12==2){}
-                          else if(on==true&&del=='b18'&&b13==2){}
-                          else if(on==true&&del=='b20'&&b14==2){}
-                          else if(on==true&&del=='b10'&&b9==2){}
+                          else if(on==true&&del=='b6'&&b7==2&&c6==0){}
+                          else if(on==true&&del=='b16'&&b12==2&&c16==0){}
+                          else if(on==true&&del=='b18'&&b13==2&&c18==0){}
+                          else if(on==true&&del=='b20'&&b14==2&&c20==0){}
+                          else if(on==true&&del=='b10'&&b9==2&&c10==0){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -1158,6 +1439,8 @@ late String del;
                                           b14=2;
                                         } else  if(del=='b16'){
                                           b12=2;
+                                        } else  if(del=='b23'){
+                                          b13=2;b18=2;
                                         } 
                                          if(del=='b6'){
                                           b7=2;
@@ -1249,20 +1532,23 @@ late String del;
                           } else if(on==false&&(b9==2)){}
                           else if(on==true&&del=='b1'){}
                           else if(on==true&&del=='b2'){}
-                          else if(on==true&&del=='b6'){}
+                          else if(on==true&&del=='b6'&&c6==0){}
+                          else if(on==true&&del=='b6'&&b7!=2&&b8!=2){}
                           else if(on==true&&del=='b11'){}
                           else if(on==true&&del=='b12'){}
                           else if(on==true&&del=='b16'){}
                           else if(on==true&&del=='b18'){}
                           else if(on==true&&del=='b20'){}
-                          else if(on==true&&del=='b21'){}
+                          else if(on==true&&del=='b21'&&c21==0){}
+                          else if(on==true&&del=='b6'&&b17!=2&&b13!=2){}
                           else if(on==true&&del=='b22'){}
                           else if(on==true&&del=='b23'){}
-                          else if(on==true&&del=='b24'){}
+                          else if(on==true&&del=='b24'&&c24==0){}
+                          else if(on==true&&del=='b6'&&b14!=2&&b19!=2){}
                           else if(on==true&&del=='b25'){}
-                          else if(on==true&&del=='b7'&&b8==2){}
-                          else if(on==true&&del=='b17'&&b13==2){}
-                          else if(on==true&&del=='b19'&&b14==2){}
+                          else if(on==true&&del=='b7'&&b8==2&&c7==0){}
+                          else if(on==true&&del=='b17'&&b13==2&&c17==0){}
+                          else if(on==true&&del=='b19'&&b14==2&&c19==0){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -1290,11 +1576,19 @@ late String del;
                                         } 
                                              if(del=='b7'){
                                           b8=2;
-                                        }else  if(del=='b19'){
+                                        }else  if(del=='b6'){
+                                          b8=2;b7=2;
+                                        }
+                                        else  if(del=='b19'){
                                           b14=2;
-                                        }else  if(del=='b17'){
+                                        }else  if(del=='b24'){
+                                          b14=2;b19=2;
+                                        }
+                                        else  if(del=='b17'){
                                           b13=2;
-                                        }     
+                                        }     else  if(del=='b21'){
+                                          b13=2;b17=2;
+                                        }
                                              if(am=='c1'&&c1==1){
                                           c9=1;
                                         }else if(am=='c2'&&c2==1){
@@ -1384,7 +1678,10 @@ late String del;
                           else if(on==true&&del=='b1'){}
                           else if(on==true&&del=='b2'){}
                           else if(on==true&&del=='b3'){}
-                          else if(on==true&&del=='b6'){}
+                          else if(on==true&&del=='b6'&&c6==0){}
+                          else if(on==true&&del=='b6'&&b7!=2&&b8!=1){}
+                          else if(on==true&&del=='b6'&&b7!=2&&b9!=1){}
+                          else if(on==true&&del=='b6'&&b9!=2&&b8!=1){}
                           else if(on==true&&del=='b7'){}
                           else if(on==true&&del=='b11'){}
                           else if(on==true&&del=='b12'){}
@@ -1393,13 +1690,15 @@ late String del;
                           else if(on==true&&del=='b17'){}
                           else if(on==true&&del=='b19'){}
                           else if(on==true&&del=='b21'){}
-                          else if(on==true&&del=='b22'){}
+                          else if(on==true&&del=='b22'&&c22==0){}
+                          else if(on==true&&del=='b22'&&b18!=2&&b14!=1){}
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b24'){}
-                          else if(on==true&&del=='b25'){}
-                          else if(on==true&&del=='b8'&&b9==2){}
-                          else if(on==true&&del=='b18'&&b14==2){}
-                          else if(on==true&&del=='b20'&&b15==2){}
+                          else if(on==true&&del=='b25'&&c25==0){}
+                          else if(on==true&&del=='b25'&&b15!=2&&b20!=1){}
+                          else if(on==true&&del=='b8'&&b9==2&&c8==0){}
+                          else if(on==true&&del=='b18'&&b14==2&&c18==0){}
+                          else if(on==true&&del=='b20'&&b15==2&&c20==0){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -1423,15 +1722,21 @@ late String del;
                                       }
                                         else{
                                         
-                                              b10=10;
+                                              b10=1;
                                         } 
                                            if(del=='b8'){
                                           b9=2;
                                         }else  if(del=='b20'){
                                           b15=2;
+                                        }else  if(del=='b25'){
+                                          b15=2;b20=2;
                                         }else  if(del=='b18'){
                                           b14=2;
-                                        } 
+                                        }else  if(del=='b22'){
+                                          b14=2;b18=2;
+                                        }
+
+
                                              if(am=='c1'&&c1==1){
                                           c10=1;
                                         }else if(am=='c2'&&c2==1){
@@ -1525,25 +1830,28 @@ late String del;
                       
                           } else if(on==false&&(b11==2)){}
                           else if(on==true&&del=='b2'){}
-                          else if(on==true&&del=='b3'){}
                           else if(on==true&&del=='b4'){}
                           else if(on==true&&del=='b5'){}
                           else if(on==true&&del=='b8'){}
                           else if(on==true&&del=='b9'){}
                           else if(on==true&&del=='b10'){}
-                          else if(on==true&&del=='b14'){}
-                          else if(on==true&&del=='b15'){}
+                          else if(on==true&&del=='b14'&&c14==0){}
+                          else if(on==true&&del=='b14'&&b13!=2&&b12!=2){}
+                          else if(on==true&&del=='b15'&&c15==0){}
+                          else if(on==true&&del=='b15'&&b12!=2&&b13!=2){}
+                          else if(on==true&&del=='b15'&&b12!=2&&b14!=2){}
+                          else if(on==true&&del=='b15'&&b14!=2&&b13!=2){}
                           else if(on==true&&del=='b18'){}
                           else if(on==true&&del=='b19'){}
                           else if(on==true&&del=='b20'){}
                           else if(on==true&&del=='b22'){}
                           else if(on==true&&del=='b24'){}
                           else if(on==true&&del=='b25'){}
-                          else if(on==true&&del=='b1'&&b6==2){}
-                          else if(on==true&&del=='b3'&&b7==2){}
-                          else if(on==true&&del=='b13'&&b12==2){}
-                          else if(on==true&&del=='b23'&&b17==2){}
-                          else if(on==true&&del=='b21'&&b16==2){}
+                          else if(on==true&&del=='b1'&&b6==2&&c1==0){}
+                          else if(on==true&&del=='b3'&&b7==2&&c3==0){}
+                          else if(on==true&&del=='b13'&&b12==2&&c13==0){}
+                          else if(on==true&&del=='b23'&&b17==2&&c23==0){}
+                          else if(on==true&&del=='b21'&&b16==2&&c21==0){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -1575,7 +1883,11 @@ late String del;
                                           b7=2;
                                         }else  if(del=='b13'){
                                           b12=2;
-                                        } 
+                                        }else  if(del=='b14'){
+                                          b12=2;b13=2;
+                                        } else  if(del=='b15'){
+                                          b11=2;b13=2;b14=2;
+                                        }
                                         else  if(del=='b23'){
                                           b17=2;
                                         }else  if(del=='b21'){
@@ -1670,21 +1982,21 @@ late String del;
                           } else if(on==false&&(b12==2)){}
                           else if(on==true&&del=='b1'){}
                           else if(on==true&&del=='b3'){}
-                          else if(on==true&&del=='b4'){}
                           else if(on==true&&del=='b5'){}
                           else if(on==true&&del=='b9'){}
                           else if(on==true&&del=='b10'){}
-                          else if(on==true&&del=='b15'){}
+                          else if(on==true&&del=='b15'&&c15==0){}
+                          else if(on==true&&del=='b15'&&b13!=2&&b14!=2){}
                           else if(on==true&&del=='b19'){}
                           else if(on==true&&del=='b20'){}
                           else if(on==true&&del=='b21'){}
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b25'){}
-                          else if(on==true&&del=='b2'&&b7==2){}
-                          else if(on==true&&del=='b4'&&b18==2){}
-                          else if(on==true&&del=='b14'&&b13==2){}
-                          else if(on==true&&del=='b24'&&b18==2){}
-                          else if(on==true&&del=='b22'&&b17==2){}
+                          else if(on==true&&del=='b2'&&b7==2&&c2==0){}
+                          else if(on==true&&del=='b4'&&b18==2&&c4==0){}
+                          else if(on==true&&del=='b14'&&b13==2&&c14==0){}
+                          else if(on==true&&del=='b24'&&b18==2&&c24==0){}
+                          else if(on==true&&del=='b22'&&b17==2&&c22==0){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -1714,6 +2026,8 @@ late String del;
                                           b7=2;
                                         }else  if(del=='b14'){
                                           b13=2;
+                                        }else  if(del=='b15'){
+                                          b13=2;b14=2;
                                         }else  if(del=='b22'){
                                           b17=2;
                                         } else  if(del=='b4'){
@@ -1815,14 +2129,14 @@ late String del;
                           else if(on==true&&del=='b20'){}
                           else if(on==true&&del=='b22'){}
                           else if(on==true&&del=='b24'){}
-                          else if(on==true&&del=='b1'&&b7==2){}
-                          else if(on==true&&del=='b3'&&b8==2){}
-                          else if(on==true&&del=='b5'&&b9==2){}
-                          else if(on==true&&del=='b15'&&b14==2){}
-                          else if(on==true&&del=='b25'&&b19==2){}
-                          else if(on==true&&del=='b23'&&b18==2){}
-                          else if(on==true&&del=='b21'&&b17==2){}
-                          else if(on==true&&del=='b11'&&b12==2){}
+                          else if(on==true&&del=='b1'&&b7==2&&c1==0){}
+                          else if(on==true&&del=='b3'&&b8==2&&c3==0){}
+                          else if(on==true&&del=='b5'&&b9==2&&c5==0){}
+                          else if(on==true&&del=='b15'&&b14==2&&c15==0){}
+                          else if(on==true&&del=='b25'&&b19==2&&c25==0){}
+                          else if(on==true&&del=='b23'&&b18==2&&c23==0){}
+                          else if(on==true&&del=='b21'&&b17==2&&c21==0){}
+                          else if(on==true&&del=='b11'&&b12==2&&c11==0){}
                           else{
                           setState(() {
                           
@@ -1961,17 +2275,18 @@ late String del;
                           else if(on==true&&del=='b5'){}
                           else if(on==true&&del=='b6'){}
                           else if(on==true&&del=='b7'){}
-                          else if(on==true&&del=='b11'){}
+                          else if(on==true&&del=='b11'&&c11==0){}
+                          else if(on==true&&del=='b11'&&b12!=2&&b13!=2){}
                           else if(on==true&&del=='b16'){}
                           else if(on==true&&del=='b17'){}
                           else if(on==true&&del=='b21'){}
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b25'){}
-                          else if(on==true&&del=='b12'&&b13==2){}
-                          else if(on==true&&del=='b2'&&b8==2){}
-                          else if(on==true&&del=='b4'&&b9==2){}
-                          else if(on==true&&del=='b24'&&b19==2){}
-                          else if(on==true&&del=='b22'&&b18==2){}
+                          else if(on==true&&del=='b12'&&b13==2&&c12==0){}
+                          else if(on==true&&del=='b2'&&b8==2&&c2==0){}
+                          else if(on==true&&del=='b4'&&b9==2&&c4==0){}
+                          else if(on==true&&del=='b24'&&b19==2&&c24==0){}
+                          else if(on==true&&del=='b22'&&b18==2&&c22==0){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -1999,14 +2314,17 @@ late String del;
                                         } 
                                           if(del=='b2'){
                                           b8=2;
-                                        }  if(del=='b22'){
+                                        }else  if(del=='b22'){
                                           b18=2;
-                                        }
+                                        }else
                                            if(del=='b4'){
                                           b9=2;
                                         }else  if(del=='b12'){
                                           b13=2;
-                                        }else  if(del=='b24'){
+                                        }else  if(del=='b11'){
+                                          b13=2;b12=2;
+                                        }
+                                        else  if(del=='b24'){
                                           b19=2;
                                         } 
 
@@ -2101,19 +2419,21 @@ late String del;
                           else if(on==true&&del=='b6'){}
                           else if(on==true&&del=='b7'){}
                           else if(on==true&&del=='b8'){}
-                          else if(on==true&&del=='b11'){}
+                          else if(on==true&&del=='b11'&&c11==0){}
+                          else if(on==true&&del=='b11'&&b12!=2&&b13!=2){}
+                          else if(on==true&&del=='b11'&&b12!=2&&b14!=2){}
+                          else if(on==true&&del=='b11'&&b13!=2&&b14!=2){}
                           else if(on==true&&del=='b12'){}
                           else if(on==true&&del=='b16'){}
                           else if(on==true&&del=='b17'){}
                           else if(on==true&&del=='b18'){}
                           else if(on==true&&del=='b21'){}
                           else if(on==true&&del=='b22'){}
-                          else if(on==true&&del=='b25'){}
-                          else if(on==true&&del=='b13'&&b14==2){}
-                          else if(on==true&&del=='b3'&&b9==2){}
-                          else if(on==true&&del=='b5'&&b10==2){}
-                          else if(on==true&&del=='b23'&&b19==2){}
-                          else if(on==true&&del=='b25'&&b20==2){}
+                          else if(on==true&&del=='b13'&&b14==2&&c13==0){}
+                          else if(on==true&&del=='b3'&&b9==2&&c3==0){}
+                          else if(on==true&&del=='b5'&&b10==2&&c5==0){}
+                          else if(on==true&&del=='b23'&&b19==2&&c23==0){}
+                          else if(on==true&&del=='b25'&&b20==2&&c25==0){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -2137,7 +2457,7 @@ late String del;
                                       }
                                         else{
                                         
-                                              b1=15;
+                                              b15=1;
                                         }
                                            if(del=='b3'){
                                           b9=2;
@@ -2149,7 +2469,11 @@ late String del;
                                           b19=2;
                                         }else  if(del=='b13'){
                                           b14=2;
-                                        } 
+                                        } else  if(del=='b11'){
+                                          b14=2;b13=2;b12=2;
+                                        }else  if(del=='b12'){
+                                          b14=2;b13=2;
+                                        }
 
                                            if(am=='c1'&&c1==1){
                                           c15=1;
@@ -2242,10 +2566,12 @@ late String del;
                             if(on==true&&(b16!=2)){
                       
                           } else if(on==false&&(b16==2)){}
-                          else if(on==true&&del=='b1'){}
+                          else if(on==true&&del=='b1'&&c1==0){}
+                          else if(on==true&&del=='b1'&&b6!=2&&b11!=2){}
                           else if(on==true&&del=='b2'){}
                           else if(on==true&&del=='b3'){}
-                          else if(on==true&&del=='b4'){}
+                          else if(on==true&&del=='b4'&&c4==0){}
+                          else if(on==true&&del=='b4'&&b8!=2&&b12!=2){}
                           else if(on==true&&del=='b5'){}
                           else if(on==true&&del=='b7'){}
                           else if(on==true&&del=='b9'){}
@@ -2253,14 +2579,18 @@ late String del;
                           else if(on==true&&del=='b13'){}
                           else if(on==true&&del=='b14'){}
                           else if(on==true&&del=='b15'){}
-                          else if(on==true&&del=='b19'){}
-                          else if(on==true&&del=='b20'){}
+                          else if(on==true&&del=='b19'&&c9==0){}
+                          else if(on==true&&del=='b19'&&b17!=2&&b18!=2){}
+                          else if(on==true&&del=='b20'&&c20==0){}
+                          else if(on==true&&del=='b20'&&b17!=2&&b18!=2){}
+                          else if(on==true&&del=='b20'&&b17!=2&&b19!=2){}
+                          else if(on==true&&del=='b20'&&b18!=2&&b19!=2){}
                           else if(on==true&&del=='b23'){}
                           else if(on==true&&del=='b24'){}
                           else if(on==true&&del=='b25'){}
-                          else if(on==true&&del=='b6'&&b11==2){}
-                          else if(on==true&&del=='b8'&&b12==2){}
-                          else if(on==true&&del=='b18'&&b17==2){}
+                          else if(on==true&&del=='b6'&&b11==2&&c6==0){}
+                          else if(on==true&&del=='b8'&&b12==2&&c8==0){}
+                          else if(on==true&&del=='b18'&&b17==2&&c18==0){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -2290,6 +2620,10 @@ late String del;
                                           b11=2;
                                         }else  if(del=='b18'){
                                           b17=2;
+                                        }else  if(del=='b19'){
+                                          b17=2;b18=2;
+                                        }else  if(del=='b20'){
+                                          b17=2;b18=2;b19=2;
                                         }else  if(del=='b8'){
                                           b12=2;
                                         } 
@@ -2380,21 +2714,24 @@ late String del;
                       
                           } else if(on==false&&(b17==2)){}
                           else if(on==true&&del=='b1'){}
-                          else if(on==true&&del=='b2'){}
+                          else if(on==true&&del=='b2'&&c2==0){}
+                          else if(on==true&&del=='b2'&&b7!=2&&b12!=2){}
                           else if(on==true&&del=='b3'){}
                           else if(on==true&&del=='b4'){}
-                          else if(on==true&&del=='b5'){}
+                          else if(on==true&&del=='b5'&&c5==0){}
+                          else if(on==true&&del=='b5'&&b9!=2&&b13!=2){}
                           else if(on==true&&del=='b6'){}
                           else if(on==true&&del=='b8'){}
                           else if(on==true&&del=='b10'){}
                           else if(on==true&&del=='b14'){}
                           else if(on==true&&del=='b15'){}
-                          else if(on==true&&del=='b20'){}
+                          else if(on==true&&del=='b20'&&c20==0){}
+                          else if(on==true&&del=='b20'&&b18!=2&&b19!=2){}
                           else if(on==true&&del=='b24'){}
                           else if(on==true&&del=='b25'){}
-                          else if(on==true&&del=='b7'&&b12==2){}
-                          else if(on==true&&del=='b9'&&b13==2){}
-                          else if(on==true&&del=='b19'&&b18==2){}
+                          else if(on==true&&del=='b7'&&b12==2&&c12==0){}
+                          else if(on==true&&del=='b9'&&b13==2&&c13==0){}
+                          else if(on==true&&del=='b19'&&b18==2&&c18==0){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -2422,11 +2759,17 @@ late String del;
                                         } 
                                         if(del=='b7'){
                                           b12=2;
+                                        }else  if(del=='b2'){
+                                          b12=2;b7=2;
+                                        }else  if(del=='b5'){
+                                          b13=2;b9=2;
                                         }else  if(del=='b9'){
                                           b13=2;
                                         }else  if(del=='b19'){
                                           b18=2;
-                                        }  
+                                        }  else  if(del=='b20'){
+                                          b19=2;b18=2;
+                                        }
 
                                            if(am=='c1'&&c1==1){
                                           c17=1;
@@ -2514,7 +2857,8 @@ late String del;
                           } else if(on==false&&(b18==2)){}
                           else if(on==true&&del=='b1'){}
                           else if(on==true&&del=='b2'){}
-                          else if(on==true&&del=='b3'){}
+                          else if(on==true&&del=='b3'&&c3==0){}
+                          else if(on==true&&del=='b3'&&b8!=2&&b13!=2){}
                           else if(on==true&&del=='b4'){}
                           else if(on==true&&del=='b5'){}
                           else if(on==true&&del=='b7'){}
@@ -2523,11 +2867,11 @@ late String del;
                           else if(on==true&&del=='b15'){}
                           else if(on==true&&del=='b21'){}
                           else if(on==true&&del=='b25'){}
-                          else if(on==true&&del=='b16'&&b17==2){}
-                          else if(on==true&&del=='b6'&&b12==2){}
-                          else if(on==true&&del=='b8'&&b13==2){}
-                          else if(on==true&&del=='b10'&&b14==2){}
-                          else if(on==true&&del=='b20'&&b19==2){}
+                          else if(on==true&&del=='b16'&&b17==2&&c16==0){}
+                          else if(on==true&&del=='b6'&&b12==2&&c6==0){}
+                          else if(on==true&&del=='b8'&&b13==2&&c8==0){}
+                          else if(on==true&&del=='b10'&&b14==2&&c10==0){}
+                          else if(on==true&&del=='b20'&&b19==2&&c20==0){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -2563,7 +2907,10 @@ late String del;
                                           b12=2;
                                         } else  if(del=='b10'){
                                           b14=2;
-                                        } 
+                                        }else  if(del=='b3'){
+                                          b13=2;b8=2;
+                                        }  
+
 
                                                 if(am=='c1'&&c1==1){
                                           c18=1;
@@ -2649,22 +2996,25 @@ late String del;
                             if(on==true&&(b19!=2)){
                       
                           } else if(on==false&&(b19==2)){}
-                          else if(on==true&&del=='b1'){}
+                          else if(on==true&&del=='b1'&&c1==0){}
+                          else if(on==true&&del=='b1'&&b7!=2&&b13!=2){}
                           else if(on==true&&del=='b2'){}
                           else if(on==true&&del=='b3'){}
-                          else if(on==true&&del=='b4'){}
+                          else if(on==true&&del=='b4'&&c4==0){}
+                          else if(on==true&&del=='b4'&&b9!=2&&b14!=2){}
                           else if(on==true&&del=='b5'){}
                           else if(on==true&&del=='b6'){}
                           else if(on==true&&del=='b8'){}
                           else if(on==true&&del=='b10'){}
                           else if(on==true&&del=='b11'){}
                           else if(on==true&&del=='b12'){}
-                          else if(on==true&&del=='b16'){}
+                          else if(on==true&&del=='b16'&&c16==0){}
+                          else if(on==true&&del=='b16'&&b17!=2&&b18!=2){}
                           else if(on==true&&del=='b21'){}
                           else if(on==true&&del=='b22'){}
-                          else if(on==true&&del=='b17'&&b18==2){}
-                          else if(on==true&&del=='b7'&&b13==2){}
-                          else if(on==true&&del=='b9'&&b14==2){}
+                          else if(on==true&&del=='b17'&&b18==2&&c17==0){}
+                          else if(on==true&&del=='b7'&&b13==2&&c7==0){}
+                          else if(on==true&&del=='b9'&&b14==2&&c9==0){}
                           
                           else{
                           setState(() { if(on==false){
@@ -2697,7 +3047,13 @@ late String del;
                                           b13=2;
                                         }else  if(del=='b9'){
                                           b14=2;
-                                        } 
+                                        } else  if(del=='b1'){
+                                          b13=2;b7=2;
+                                        }else  if(del=='b4'){
+                                          b14=2;b9=2;
+                                        }else  if(del=='b16'){
+                                          b17=2;b18=2;
+                                        }
 
                                            
                                              if(am=='c1'&&c1==1){
@@ -2785,24 +3141,30 @@ late String del;
                       
                           } else if(on==false&&(b20==2)){}
                           else if(on==true&&del=='b1'){}
-                          else if(on==true&&del=='b2'){}
+                          else if(on==true&&del=='b2'&&c2==0){}
+                          else if(on==true&&del=='b2'&&b8!=2&&b14!=2){}
                           else if(on==true&&del=='b3'){}
                           else if(on==true&&del=='b4'){}
-                          else if(on==true&&del=='b5'){}
+                          else if(on==true&&del=='b5'&&c5==0){}
+                          else if(on==true&&del=='b5'&&b10!=2&&b15!=2){}
                           else if(on==true&&del=='b6'){}
                           else if(on==true&&del=='b7'){}
                           else if(on==true&&del=='b9'){}
                           else if(on==true&&del=='b11'){}
                           else if(on==true&&del=='b12'){}
                           else if(on==true&&del=='b13'){}
-                          else if(on==true&&del=='b16'){}
-                          else if(on==true&&del=='b17'){}
+                          else if(on==true&&del=='b16'&&c16==0){}
+                          else if(on==true&&del=='b16'&&b17!=2&&b18!=2){}
+                          else if(on==true&&del=='b16'&&b17!=2&&b19!=2){}
+                          else if(on==true&&del=='b16'&&b18!=2&&b19!=2){}
+                          else if(on==true&&del=='b17'&&c17==0){}
+                          else if(on==true&&del=='b17'&&b19!=2&&b18!=2){}
                           else if(on==true&&del=='b21'){}
                           else if(on==true&&del=='b22'){}
                           else if(on==true&&del=='b23'){}
-                          else if(on==true&&del=='b18'&&b19==2){}
-                          else if(on==true&&del=='b8'&&b14==2){}
-                          else if(on==true&&del=='b10'&&b15==2){}
+                          else if(on==true&&del=='b18'&&b19==2&&c18==0){}
+                          else if(on==true&&del=='b8'&&b14==2&&c8==0){}
+                          else if(on==true&&del=='b10'&&b15==2&&c10==0){}
                          
                           else{
                           setState(() { if(on==false){
@@ -2835,7 +3197,15 @@ late String del;
                                           b15=2;
                                         }else  if(del=='b8'){
                                           b14=2;
-                                        } 
+                                        } else  if(del=='b2'){
+                                          b14=2;b8=2;
+                                        }else  if(del=='b5'){
+                                          b15=2;b10=2;
+                                        }else  if(del=='b17'){
+                                          b18=2;b19=2;
+                                        }else  if(del=='b16'){
+                                          b17=2;b18=2;b19=2;
+                                        }
 
                                            
                                              if(am=='c1'&&c1==1){
@@ -2928,15 +3298,23 @@ late String del;
                             if(on==true&&(b21!=2)){
                       
                           } else if(on==false&&(b21==2)){}
-                          else if(on==true&&del=='b1'){}
+                          else if(on==true&&del=='b1'&&c1==0){}
+                          else if(on==true&&del=='b1'&&b6!=2&&b11!=2){}
+                          else if(on==true&&del=='b1'&&b6!=2&&b16!=2){}
+                          else if(on==true&&del=='b1'&&b16!=2&&b11!=2){}
                           else if(on==true&&del=='b2'){}
                           else if(on==true&&del=='b3'){}
                           else if(on==true&&del=='b4'){}
-                          else if(on==true&&del=='b5'){}
-                          else if(on==true&&del=='b6'){}
+                          else if(on==true&&del=='b5'&&c5==0){}
+                          else if(on==true&&del=='b5'&&b9!=2&&b13!=2){}
+                          else if(on==true&&del=='b5'&&b9!=2&&b17!=2){}
+                          else if(on==true&&del=='b5'&&b13!=2&&b17!=2){}
+                          else if(on==true&&del=='b6'&&c6==0){}
+                          else if(on==true&&del=='b6'&&b11!=2&&b16!=2){}
                           else if(on==true&&del=='b7'){}
                           else if(on==true&&del=='b8'){}
-                          else if(on==true&&del=='b9'){}
+                          else if(on==true&&del=='b9'&&c9==0){}
+                          else if(on==true&&del=='b9'&&b13!=2&&b17!=2){}
                           else if(on==true&&del=='b10'){}
                           else if(on==true&&del=='b12'){}
                           else if(on==true&&del=='b14'){}
@@ -2944,11 +3322,15 @@ late String del;
                           else if(on==true&&del=='b18'){}
                           else if(on==true&&del=='b19'){}
                           else if(on==true&&del=='b20'){}
-                          else if(on==true&&del=='b24'){}
-                          else if(on==true&&del=='b25'){}
-                          else if(on==true&&del=='b11'&&b16==2){}
-                          else if(on==true&&del=='b13'&&b17==2){}
-                          else if(on==true&&del=='b23'&&b22==2){}
+                          else if(on==true&&del=='b24'&&c24==0){}
+                          else if(on==true&&del=='b24'&&b22!=2&&b23!=2){}
+                          else if(on==true&&del=='b25'&&c25==0){}
+                          else if(on==true&&del=='b25'&&b22!=2&&b23!=2){}
+                          else if(on==true&&del=='b25'&&b23!=2&&b24!=2){}
+                          else if(on==true&&del=='b25'&&b22!=2&&b24!=2){}
+                          else if(on==true&&del=='b11'&&b16==2&&c11==0){}
+                          else if(on==true&&del=='b13'&&b17==2&&c13==0){}
+                          else if(on==true&&del=='b23'&&b22==2&&c23==0){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -2980,7 +3362,19 @@ late String del;
                                           b17=2;
                                         }else  if(del=='b23'){
                                           b22=2;
-                                        }     
+                                        }  else  if(del=='b1'){
+                                          b6=2;b11=2;b16=2;
+                                        }   else  if(del=='b6'){
+                                          b11=2;b16=2;
+                                        }else  if(del=='b5'){
+                                          b9=2;b13=2;b17=2;
+                                        }else  if(del=='b9'){
+                                          b13=2;b17=2;
+                                        }else  if(del=='b25'){
+                                          b22=2;b23=2;b24=2;
+                                        }else  if(del=='b24'){
+                                          b22=2;b23=2;
+                                        }
 
                                      
                                              if(am=='c1'&&c1==1){
@@ -3071,24 +3465,30 @@ late String del;
                       
                           } else if(on==false&&(b22==2)){}
                           else if(on==true&&del=='b1'){}
-                          else if(on==true&&del=='b2'){}
+                          else if(on==true&&del=='b2'&&c2==0){}
+                          else if(on==true&&del=='b2'&&b7!=2&&b12!=2){}
+                          else if(on==true&&del=='b2'&&b7!=2&&b17!=2){}
+                          else if(on==true&&del=='b2'&&b17!=2&&b12!=2){}
                           else if(on==true&&del=='b3'){}
                           else if(on==true&&del=='b4'){}
                           else if(on==true&&del=='b5'){}
                           else if(on==true&&del=='b6'){}
-                          else if(on==true&&del=='b7'){}
+                          else if(on==true&&del=='b7'&&c7==0){}
+                          else if(on==true&&del=='b7'&&b17!=2&&b12!=2){}
                           else if(on==true&&del=='b8'){}
                           else if(on==true&&del=='b9'){}
-                          else if(on==true&&del=='b10'){}
+                          else if(on==true&&del=='b10'&&c10==0){}
+                          else if(on==true&&del=='b10'&&b14!=2&&b18!=2){}
                           else if(on==true&&del=='b11'){}
                           else if(on==true&&del=='b13'){}
                           else if(on==true&&del=='b15'){}
                           else if(on==true&&del=='b19'){}
                           else if(on==true&&del=='b20'){}
-                          else if(on==true&&del=='b25'){}
-                          else if(on==true&&del=='b12'&&b17==2){}
-                          else if(on==true&&del=='b14'&&b18==2){}
-                          else if(on==true&&del=='b24'&&b23==2){}
+                          else if(on==true&&del=='b25'&&c25==0){}
+                          else if(on==true&&del=='b25'&&b23!=2&&b24!=2){}
+                          else if(on==true&&del=='b12'&&b17==2&&c12==0){}
+                          else if(on==true&&del=='b14'&&b18==2&&c14==0){}
+                          else if(on==true&&del=='b24'&&b23==2&&c24==0){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -3120,7 +3520,15 @@ late String del;
                                           b23=2;
                                         }    else  if(del=='b14'){
                                           b18=2;
-                                        }    
+                                        }    else  if(del=='b2'){
+                                          b12=2;b7=2;b17=2;
+                                        }    else  if(del=='b7'){
+                                          b12=2;b17=2;
+                                        }    else  if(del=='b10'){
+                                          b14=2;
+                                        }    else  if(del=='b25'){
+                                          b23=2;b24=2;
+                                        }
 
                                   
                                              if(am=='c1'&&c1==1){
@@ -3211,23 +3619,27 @@ late String del;
                           } else if(on==false&&(b23==2)){}
                           else if(on==true&&del=='b1'){}
                           else if(on==true&&del=='b2'){}
-                          else if(on==true&&del=='b3'){}
+                          else if(on==true&&del=='b3'&&c3==0){}
+                          else if(on==true&&del=='b3'&&b8!=2&&b13!=2){}
+                          else if(on==true&&del=='b3'&&b18!=2&&b13!=2){}
+                          else if(on==true&&del=='b3'&&b8!=2&&b18!=2){}
                           else if(on==true&&del=='b4'){}
                           else if(on==true&&del=='b5'){}
                           else if(on==true&&del=='b6'){}
                           else if(on==true&&del=='b7'){}
-                          else if(on==true&&del=='b8'){}
+                          else if(on==true&&del=='b8'&&c8==0){}
+                          else if(on==true&&del=='b8'&&b18!=2&&b13!=2){}
                           else if(on==true&&del=='b9'){}
                           else if(on==true&&del=='b10'){}
                           else if(on==true&&del=='b12'){}
                           else if(on==true&&del=='b14'){}
                           else if(on==true&&del=='b16'){}
                           else if(on==true&&del=='b20'){}
-                          else if(on==true&&del=='b21'&&b22==2){}
-                          else if(on==true&&del=='b11'&&b17==2){}
-                          else if(on==true&&del=='b13'&&b18==2){}
-                          else if(on==true&&del=='b15'&&b19==2){}
-                          else if(on==true&&del=='b25'&&b24==2){}
+                          else if(on==true&&del=='b21'&&b22==2&&c21==0){}
+                          else if(on==true&&del=='b11'&&b17==2&&c11==0){}
+                          else if(on==true&&del=='b13'&&b18==2&&c13==0){}
+                          else if(on==true&&del=='b15'&&b19==2&&c15==0){}
+                          else if(on==true&&del=='b25'&&b24==2&&c25==0){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -3263,6 +3675,10 @@ late String del;
                                           b17=2;
                                         }  else  if(del=='b15'){
                                           b19=2;
+                                        }  else  if(del=='b3'){
+                                          b8=2;b13=2;b18=2;
+                                        }    else  if(del=='b8'){
+                                          b13=2;b18=2;
                                         }       
 
                                          
@@ -3356,22 +3772,28 @@ late String del;
                           else if(on==true&&del=='b1'){}
                           else if(on==true&&del=='b2'){}
                           else if(on==true&&del=='b3'){}
-                          else if(on==true&&del=='b4'){}
+                          else if(on==true&&del=='b4'&&c4==0){}
+                          else if(on==true&&del=='b4'&&b9!=2&&b14!=2){}
+                          else if(on==true&&del=='b4'&&b9!=2&&b19!=2){}
+                          else if(on==true&&del=='b4'&&b19!=2&&b14!=2){}
                           else if(on==true&&del=='b5'){}
-                          else if(on==true&&del=='b6'){}
+                          else if(on==true&&del=='b6'&&c6==0){}
+                          else if(on==true&&del=='b6'&&b12!=2&&b18!=2){}
                           else if(on==true&&del=='b7'){}
                           else if(on==true&&del=='b8'){}
-                          else if(on==true&&del=='b9'){}
+                          else if(on==true&&del=='b9'&&c9==0){}
+                          else if(on==true&&del=='b9'&&b19!=2&&b14!=2){}
                           else if(on==true&&del=='b10'){}
                           else if(on==true&&del=='b11'){}
                           else if(on==true&&del=='b13'){}
                           else if(on==true&&del=='b15'){}
                           else if(on==true&&del=='b16'){}
                           else if(on==true&&del=='b17'){}
-                          else if(on==true&&del=='b21'){}
-                          else if(on==true&&del=='b22'&&b23==2){}
-                          else if(on==true&&del=='b12'&&b18==2){}
-                          else if(on==true&&del=='b14'&&b19==2){}
+                          else if(on==true&&del=='b21'&&c21==0){}
+                          else if(on==true&&del=='b21'&&b22!=2&&b23!=2){}
+                          else if(on==true&&del=='b22'&&b23==2&&c22==0){}
+                          else if(on==true&&del=='b12'&&b18==2&&c12==0){}
+                          else if(on==true&&del=='b14'&&b19==2&&c14==0){}
                           else{
                           setState(() { if(on==false){
                             on=true;
@@ -3403,7 +3825,15 @@ late String del;
                                           b19=2;
                                         }else  if(del=='b12'){
                                           b18=2;
-                                        } 
+                                        } else  if(del=='b4'){
+                                          b9=2;b14=2;b19=2;
+                                        } else  if(del=='b9'){
+                                          b14=2;b19=2;
+                                        } else  if(del=='b6'){
+                                          b12=2;b18=2;
+                                        } else  if(del=='b21'){
+                                          b22=2;b23=2;
+                                        }
 
                                          
                                              if(am=='c1'&&c1==1){
@@ -3492,27 +3922,39 @@ late String del;
                             if(on==true&&(b25!=2)){
                       
                           } else if(on==false&&(b25==2)){}
-                          else if(on==true&&del=='b1'){}
+                          else if(on==true&&del=='b1'&&c1==0){}
+                          else if(on==true&&del=='b1'&&b7!=2&&b13!=2){}
+                          else if(on==true&&del=='b1'&&b7!=2&&b19!=2){}
+                          else if(on==true&&del=='b1'&&b13!=2&&b19!=2){}
                           else if(on==true&&del=='b2'){}
                           else if(on==true&&del=='b3'){}
                           else if(on==true&&del=='b4'){}
-                          else if(on==true&&del=='b5'){}
+                          else if(on==true&&del=='b5'&&c5==0){}
+                          else if(on==true&&del=='b5'&&b10!=2&&b15!=2){}
+                          else if(on==true&&del=='b5'&&b10!=2&&b20!=2){}
+                          else if(on==true&&del=='b5'&&b15!=2&&b20!=2){}
                           else if(on==true&&del=='b6'){}
-                          else if(on==true&&del=='b7'){}
+                          else if(on==true&&del=='b7'&&c7==0){}
+                          else if(on==true&&del=='b7'&&b13!=2&&b19!=2){}
                           else if(on==true&&del=='b8'){}
                           else if(on==true&&del=='b9'){}
-                          else if(on==true&&del=='b10'){}
+                          else if(on==true&&del=='b10'&&c10==0){}
+                          else if(on==true&&del=='b10'&&b15!=2&&b20!=2){}
                           else if(on==true&&del=='b11'){}
                           else if(on==true&&del=='b12'){}
                           else if(on==true&&del=='b14'){}
                           else if(on==true&&del=='b16'){}
                           else if(on==true&&del=='b17'){}
                           else if(on==true&&del=='b18'){}
-                          else if(on==true&&del=='b21'){}
-                          else if(on==true&&del=='b22'){}
-                          else if(on==true&&del=='b23'&&b24==2){}
-                          else if(on==true&&del=='b13'&&b19==2){}
-                          else if(on==true&&del=='b15'&&b20==2){}
+                          else if(on==true&&del=='b21'&&c21==0){}
+                          else if(on==true&&del=='b21'&&b22!=2&&b23!=2){}
+                          else if(on==true&&del=='b21'&&b22!=2&&b24!=2){}
+                          else if(on==true&&del=='b21'&&b23!=2&&b24!=2){}
+                          else if(on==true&&del=='b22'&&c22==0){}
+                          else if(on==true&&del=='b22'&&b23!=2&&b24!=2){}
+                          else if(on==true&&del=='b23'&&b24==2&&c23==0){}
+                          else if(on==true&&del=='b13'&&b19==2&&c13==0){}
+                          else if(on==true&&del=='b15'&&b20==2&&c15==0){}
                       
                           else{
                           setState(() {
@@ -3548,7 +3990,19 @@ late String del;
                                           b19=2;
                                         }else  if(del=='b15'){
                                           b20=2;
-                                        } 
+                                        }else  if(del=='b1'){
+                                          b7=2;b13=2;b19=2;
+                                        }else  if(del=='b7'){
+                                          b13=2;b19=2;
+                                        } else  if(del=='b5'){
+                                          b20=2;b10=2;b15=2;
+                                        }else  if(del=='b10'){
+                                          b20=2;b15=2;
+                                        }else  if(del=='b21'){
+                                          b22=2;b23=2;b24=2;
+                                        }else  if(del=='b22'){
+                                          b23=2;b24=2;
+                                        }
                                          
                                              if(am=='c1'&&c1==1){
                                           c25=1;
