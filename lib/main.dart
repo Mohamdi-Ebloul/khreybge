@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:untitled1/page1.dart';
 import 'package:untitled1/screen.dart';
+import 'package:untitled1/sig/sig.dart';
 import 'package:untitled1/test.dart';
 import 'createuser.dart';
 import 'khreybge.dart';
@@ -24,7 +25,7 @@ class MyApp extends StatelessWidget {
       ),
 
 
-      home:  screen(),
+      home:  sig(),
     routes: {
 
     'home': (context) => MyHomePage(),

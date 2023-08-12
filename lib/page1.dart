@@ -22,7 +22,7 @@ class _MyHomePageState extends State<MyHomePage> {
     try {
       // Envoyer une requête POST à votre backend Django
       final response = await http.post(
-        Uri.parse('http://192.168.100.8:8000/create_sal/$nomuser/'),
+        Uri.parse('http://192.168.1.9:8000/create_sal/$nomuser/'),
         body: {
 
         },
@@ -51,7 +51,7 @@ class _MyHomePageState extends State<MyHomePage> {
     try {
       // Envoyer une requête POST à votre backend Django
       final response = await http.post(
-        Uri.parse('http://192.168.100.8:8000/entrer_sal/$code/$nomuser/'),
+        Uri.parse('http://192.168.1.9:8000/entrer_sal/$code/$nomuser/'),
         body: {
 
         },

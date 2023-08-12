@@ -41,7 +41,212 @@ class LinePainter2 extends CustomPainter {
   @override
   bool shouldRepaint(CustomPainter oldDelegate) => false;
 }
+class MyLinePainter0 extends CustomPainter {
+  final double line1Length;
+  final double line2Length;
+  final Color lineColor;
 
+  MyLinePainter0({required this.line1Length, required this.line2Length, required this.lineColor});
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final paint = Paint()
+      ..color = Color.fromARGB(255, 167, 94, 0)
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 4.0;
+
+    // Calculate line endpoints based on line length and angle
+    final double centerX = size.width / 2;
+    final double centerY = size.height / 2;
+    final double halfLine1Length = line1Length / 2;
+    final double halfLine2Length = line2Length / 2;
+    final double line1StartX = centerX ;
+    final double line1EndX = centerX ;
+    final double line1StartY = centerY;
+    final double line1EndY = centerY;
+    final double line2StartX = centerX;
+    final double line2EndX = centerX;
+    final double line2StartY = centerY ;
+    final double line2EndY = centerY + halfLine2Length;
+    // Draw lines
+    canvas.drawLine(Offset(line1StartX, line1StartY), Offset(line1EndX, line1EndY), paint);
+
+    // Draw arrowhead
+    final arrowHeadPaint = Paint()
+      ..color = Colors.black
+      ..style = PaintingStyle.fill;
+    Path path = Path();
+    path.moveTo(centerX + halfLine1Length, centerY);
+    path.lineTo(centerX + halfLine1Length - 30, centerY - 7);
+    path.lineTo(centerX + halfLine1Length - 30, centerY + 7);
+    path.close();
+    canvas.drawPath(path, arrowHeadPaint);
+  }
+
+  @override
+  bool shouldRepaint(CustomPainter oldDelegate) => false;
+}
+class MyLinePainter00 extends CustomPainter {
+  final double line1Length;
+  final double line2Length;
+  final Color lineColor;
+
+  MyLinePainter00({required this.line1Length, required this.line2Length, required this.lineColor});
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final paint = Paint()
+      ..color = Color.fromARGB(255, 167, 94, 0)
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 4.0;
+
+    // Calculate line endpoints based on line length and angle
+    final double centerX = size.width / 2;
+    final double centerY = size.height / 2;
+    final double halfLine1Length = line1Length / 2;
+    final double halfLine2Length = line2Length / 2;
+    final double line1StartX = centerX ;
+    final double line1EndX = centerX;
+    final double line1StartY = centerY;
+    final double line1EndY = centerY;
+    final double line2StartX = centerX;
+    final double line2EndX = centerX;
+    final double line2StartY = centerY;
+    final double line2EndY = centerY + halfLine2Length;
+
+    // Draw lines
+    canvas.drawLine(Offset(line1StartX, line1StartY), Offset(line1EndX, line1EndY), paint);
+
+    // Draw arrowhead
+    final arrowHeadPaint = Paint()
+      ..color = Colors.white
+      ..style = PaintingStyle.fill;
+    Path path = Path();
+    path.moveTo(centerX - halfLine1Length, centerY);
+    path.lineTo(centerX - halfLine1Length + 30, centerY - 7);
+    path.lineTo(centerX - halfLine1Length + 30, centerY + 7);
+    path.close();
+    canvas.drawPath(path, arrowHeadPaint);
+
+
+
+  }
+
+  @override
+  bool shouldRepaint(CustomPainter oldDelegate) => false;
+}
+
+class MyLinePainter01 extends CustomPainter {
+  final double line1Length;
+  final double line2Length;
+  final Color lineColor;
+
+  MyLinePainter01({required this.line1Length, required this.line2Length, required this.lineColor});
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final paint = Paint()
+      ..color = Color.fromARGB(255, 167, 94, 0)
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 4.0;
+
+    // Calculate line endpoints based on line length and angle
+    final double centerX = size.width / 2;
+    final double centerY = size.height / 2;
+    final double halfLine1Length = line1Length / 2;
+    final double halfLine2Length = line2Length / 2;
+    final double line1StartX = centerX;
+    final double line1EndX = centerX;
+    final double line1StartY = centerY ;
+    final double line1EndY =centerY;
+    final double line2StartX = centerX - halfLine2Length;
+    final double line2EndX = centerX ;
+    final double line2StartY = centerY;
+    final double line2EndY = centerY;
+
+    // Draw lines
+    canvas.drawLine(Offset(line1StartX, line1StartY), Offset(line1EndX, line1EndY), paint);
+
+    final arrowHeadPaint = Paint()
+      ..style = PaintingStyle.fill;
+
+    arrowHeadPaint.color = Colors.white;
+    Path whiteArrowPath = Path();
+    whiteArrowPath.moveTo(centerX, centerY + halfLine1Length);
+    whiteArrowPath.lineTo(centerX - 10, centerY + halfLine1Length - 30);
+    whiteArrowPath.lineTo(centerX + 0, centerY + halfLine1Length - 30);
+    whiteArrowPath.close();
+    canvas.drawPath(whiteArrowPath, arrowHeadPaint);
+
+    arrowHeadPaint.color = Colors.black;
+    Path blackArrowPath = Path();
+    blackArrowPath.moveTo(centerX, centerY + halfLine1Length);
+    blackArrowPath.lineTo(centerX - 0, centerY + halfLine1Length - 30);
+    blackArrowPath.lineTo(centerX + 10, centerY + halfLine1Length - 30);
+    blackArrowPath.close();
+    canvas.drawPath(blackArrowPath, arrowHeadPaint);
+
+
+  }
+
+  @override
+  bool shouldRepaint(CustomPainter oldDelegate) => false;
+}
+class MyLinePainter02 extends CustomPainter {
+  final double line1Length;
+  final double line2Length;
+  final Color lineColor;
+
+  MyLinePainter02({required this.line1Length, required this.line2Length, required this.lineColor});
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final paint = Paint()
+      ..color = Color.fromARGB(255, 167, 94, 0)
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 4.0;
+
+    // Calculate line endpoints based on line length and angle
+    final double centerX = size.width / 2;
+    final double centerY = size.height / 2;
+    final double halfLine1Length = line1Length / 2;
+    final double halfLine2Length = line2Length / 2;
+    final double line1StartX = centerX;
+    final double line1EndX = centerX;
+    final double line1StartY = centerY ;
+    final double line1EndY = centerY ;
+    final double line2StartX = centerX - halfLine2Length;
+    final double line2EndX = centerX + halfLine2Length;
+    final double line2StartY = centerY;
+    final double line2EndY = centerY;
+
+    // Draw lines
+    canvas.drawLine(Offset(line1StartX, line1StartY), Offset(line1EndX, line1EndY), paint);
+
+
+    final arrowHeadPaint = Paint()
+      ..style = PaintingStyle.fill;
+
+    arrowHeadPaint.color = Colors.white;
+    Path whiteArrowPath = Path();
+    whiteArrowPath.moveTo(centerX, centerY - halfLine1Length);
+    whiteArrowPath.lineTo(centerX - 10, centerY - halfLine1Length + 30);
+    whiteArrowPath.lineTo(centerX + 0, centerY - halfLine1Length + 30);
+    whiteArrowPath.close();
+    canvas.drawPath(whiteArrowPath, arrowHeadPaint);
+
+    arrowHeadPaint.color = Colors.black;
+    Path blackArrowPath = Path();
+    blackArrowPath.moveTo(centerX, centerY - halfLine1Length);
+    blackArrowPath.lineTo(centerX - 0, centerY - halfLine1Length + 30);
+    blackArrowPath.lineTo(centerX + 10, centerY - halfLine1Length + 30);
+    blackArrowPath.close();
+    canvas.drawPath(blackArrowPath, arrowHeadPaint);
+  }
+
+  @override
+  bool shouldRepaint(CustomPainter oldDelegate) => false;
+}
 
 class MyLinePainter2 extends CustomPainter {
   final double line1Length;

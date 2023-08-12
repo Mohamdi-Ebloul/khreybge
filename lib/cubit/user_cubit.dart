@@ -10,7 +10,7 @@ class UserCubit extends Cubit<UserState> {
     try {
       // Envoyer une requête POST à votre backend Django
       final response = await http.post(
-        Uri.parse('http://192.168.100.8:8000/create_user/'),
+        Uri.parse('http://192.168.1.9:8000/create_user/'),
         body: {},
       );
 

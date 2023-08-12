@@ -83,7 +83,7 @@ class _gameState extends State<game> {
   late var sms=[];
 
   Future get(String code, String nom) async {
-    var url = 'http://192.168.100.8:8000/games/$code/$nom/';
+    var url = 'http://192.168.1.9:8000/games/$code/$nom/';
     try {
       var response = await http.get(Uri.parse(url));
       if (response.statusCode == 200) {
@@ -10528,7 +10528,7 @@ class _gameState extends State<game> {
       // Envoyer une requête POST à votre backend Django
       final response = await http.post(
         Uri.parse(
-            'http://192.168.100.8:8000/click/$nomuser/$name/$delt/$am/$on/$b1/$b2/$b3/$b4/$b5/$b6/$b7/$b8/$b9/$b10/$b11/$b12/$b13/$b14/$b15/$b16/$b17/$b18/$b19/$b20/$b21/$b22/$b23/$b24/$b25/$c1/$c2/$c3/$c4/$c5/$c6/$c7/$c8/$c9/$c10/$c11/$c12/$c13/$c14/$c15/$c16/$c17/$c18/$c19/$c20/$c21/$c22/$c23/$c24/$c25/'),
+            'http://192.168.1.9:8000/click/$nomuser/$name/$delt/$am/$on/$b1/$b2/$b3/$b4/$b5/$b6/$b7/$b8/$b9/$b10/$b11/$b12/$b13/$b14/$b15/$b16/$b17/$b18/$b19/$b20/$b21/$b22/$b23/$b24/$b25/$c1/$c2/$c3/$c4/$c5/$c6/$c7/$c8/$c9/$c10/$c11/$c12/$c13/$c14/$c15/$c16/$c17/$c18/$c19/$c20/$c21/$c22/$c23/$c24/$c25/'),
       );
 
       if (response.statusCode == 200) {
@@ -10548,7 +10548,7 @@ class _gameState extends State<game> {
       // Envoyer une requête POST à votre backend Django
       final response = await http.post(
         Uri.parse(
-            'http://192.168.100.8:8000/transfersms/$message/$code/$nomuser/'),
+            'http://192.168.1.9:8000/transfersms/$message/$code/$nomuser/'),
         body: {},
       );
 
@@ -10567,7 +10567,7 @@ class _gameState extends State<game> {
       // Envoyer une requête POST à votre backend Django
       final response = await http.post(
         Uri.parse(
-            'http://192.168.100.8:8000/Quiter/$code/$nomuser/'),
+            'http://192.168.1.9:8000/Quiter/$code/$nomuser/'),
         body: {},
       );
 
